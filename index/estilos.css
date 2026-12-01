@@ -462,6 +462,9 @@ footer a:hover { color: var(--acc-text); }
   .card.big .card-img img { object-position: center; }
 }
 
+/* Botones de la ventana del proyecto: abrir y ver código */
+.modal-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
 /* ==========================================================
    Escena del proyecto: portátil y móvil con las capturas
    ========================================================== */

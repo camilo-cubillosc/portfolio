@@ -241,6 +241,7 @@ function openModal(i) {
   document.getElementById("mTech").textContent = p.tecnologias.join(" · ");
   document.getElementById("mLearn").textContent = p.aprendizaje;
   document.getElementById("mLink").href = p.enlace;
+  document.getElementById("mCode").href = p.codigo;
   // Escena con portátil y móvil: solo si el proyecto tiene captura móvil ("movil" en proyectos.js)
   const conEscena = Boolean(p.movil);
   document.getElementById("mEscena").hidden = !conEscena;

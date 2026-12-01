@@ -19,6 +19,7 @@ const PROYECTOS = [
     tecnologias: ["HTML", "CSS", "JavaScript"],
     aprendizaje: "Combinar dos filtros a la vez con atributos data-* y validar un formulario con mensajes propios.",
     enlace: "conecta/",
+    codigo: "https://github.com/camilo-cubillosc/portfolio/tree/main/conecta",
     galeria: ["imagenes/conecta.jpg"],
     movil: "imagenes/conecta-movil.jpg"
   },
@@ -29,6 +30,7 @@ const PROYECTOS = [
     tecnologias: ["JavaScript", "CSS"],
     aprendizaje: "Programar la decisión de la CPU recorriendo las combinaciones ganadoras.",
     enlace: "3-en-raya/",
+    codigo: "https://github.com/camilo-cubillosc/portfolio/tree/main/3-en-raya",
     galeria: ["imagenes/3-en-raya.jpg"],
     movil: "imagenes/3-en-raya-movil.jpg"
   },
@@ -39,6 +41,7 @@ const PROYECTOS = [
     tecnologias: ["JavaScript", "HTML", "CSS"],
     aprendizaje: "Filtrar tarjetas en tiempo real y mantener una lista con arrays (push, filter, includes).",
     enlace: "Halloween/",
+    codigo: "https://github.com/camilo-cubillosc/portfolio/tree/main/Halloween",
     galeria: ["imagenes/halloween.jpg"],
     movil: "imagenes/halloween-movil.jpg"
   },
@@ -49,6 +52,7 @@ const PROYECTOS = [
     tecnologias: ["HTML", "CSS"],
     aprendizaje: "Maquetar una página larga por secciones con Grid y Flexbox.",
     enlace: "Universo_Marvel/",
+    codigo: "https://github.com/camilo-cubillosc/portfolio/tree/main/Universo_Marvel",
     galeria: ["imagenes/universo-marvel.jpg"],
     movil: "imagenes/universo-marvel-movil.jpg"
   },
@@ -59,6 +63,7 @@ const PROYECTOS = [
     tecnologias: ["JavaScript", "CSS"],
     aprendizaje: "Maquetar el teclado con CSS Grid y controlar errores con try/catch.",
     enlace: "Calculadora/",
+    codigo: "https://github.com/camilo-cubillosc/portfolio/tree/main/Calculadora",
     galeria: ["imagenes/calculadora.jpg"],
     movil: "imagenes/calculadora-movil.jpg"
   },
@@ -69,6 +74,7 @@ const PROYECTOS = [
     tecnologias: ["JavaScript", "CSS"],
     aprendizaje: "Generar números aleatorios sin repetir con arrays y reunir tres sorteos en una sola web.",
     enlace: "Loteria-Virtual/",
+    codigo: "https://github.com/camilo-cubillosc/portfolio/tree/main/Loteria-Virtual",
     galeria: ["imagenes/loteria-virtual.jpg"],
     movil: "imagenes/loteria-virtual-movil.jpg"
   },
@@ -79,6 +85,7 @@ const PROYECTOS = [
     tecnologias: ["JavaScript", "CSS"],
     aprendizaje: "Elegir al azar con Math.random y comparar las dos jugadas con condicionales.",
     enlace: "piedra-papel-tijera/",
+    codigo: "https://github.com/camilo-cubillosc/portfolio/tree/main/piedra-papel-tijera",
     galeria: ["imagenes/piedra-papel-tijera.jpg"],
     movil: "imagenes/piedra-papel-tijera-movil.jpg"
   },
@@ -89,6 +96,7 @@ const PROYECTOS = [
     tecnologias: ["HTML", "CSS", "JavaScript"],
     aprendizaje: "Usar HTML semántico (section, article, details) y cuidar la accesibilidad.",
     enlace: "Lanterns/",
+    codigo: "https://github.com/camilo-cubillosc/portfolio/tree/main/Lanterns",
     galeria: ["imagenes/lanterns.jpg"],
     movil: "imagenes/lanterns-movil.jpg"
   }
