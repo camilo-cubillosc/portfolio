@@ -1,0 +1,130 @@
+/* ---------- Página ---------- */
+body {
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 18px;
+    text-align: center;
+    color: #ffffff;
+    background-color: #0b1b3a;
+    background-image: url("Piedra_Papel_Tijeras.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Panel oscuro semitransparente para que el texto se lea sobre el fondo */
+.juego {
+    max-width: 520px;
+    margin: 5vh auto 0;
+    padding: 25px 20px 30px;
+    background-color: rgba(8, 16, 40, 0.82);
+    border-radius: 15px;
+}
+
+h1 {
+    font-size: 36px;
+    margin: 0 0 10px;
+}
+
+.ayuda {
+    margin: 0 0 20px;
+    color: #cfd8ea;
+}
+
+/* ---------- Botones de jugada ---------- */
+.jugadas {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+button {
+    padding: 15px 22px;
+    border: none;
+    border-radius: 15px;
+    font-family: inherit;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.jugada {
+    background-color: #ffffff;
+    color: #0b1b3a;
+}
+
+.jugada:hover {
+    background-color: #ffd54a;
+}
+
+/* ---------- Ronda y resultado ---------- */
+.ronda {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 25px;
+    font-size: 20px;
+}
+
+.ronda p {
+    margin: 0;
+}
+
+.ronda span {
+    font-weight: bold;
+    color: #ffd54a;
+}
+
+.resultado {
+    min-height: 30px;
+    margin: 20px 0;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* ---------- Marcador ---------- */
+.marcador {
+    display: flex;
+    justify-content: space-around;
+    padding: 14px;
+    margin-bottom: 25px;
+    background-color: rgba(255, 255, 255, 0.12);
+    border-radius: 15px;
+}
+
+.puntos {
+    flex: 1;
+    font-size: 16px;
+}
+
+.numero {
+    display: block;
+    margin-top: 6px;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+/* ---------- Botón Nueva partida ---------- */
+.reiniciar {
+    background-color: #2f7bff;
+    color: #ffffff;
+}
+
+.reiniciar:hover {
+    background-color: #1c5fd6;
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width: 500px) {
+    h1 {
+        font-size: 28px;
+    }
+
+    .ronda {
+        gap: 20px;
+    }
+}

@@ -1,0 +1,738 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta name="description" content="Conecta: prototipo educativo de una web para conocer gente, con filtros de perfiles, registro de demostración y chat ficticio.">
+        <title>Conecta | Una conversación, mil posibilidades</title>
+        <link rel="stylesheet" href="estilo.css">
+    </head>
+    <body>
+        <!-- ===== Cabecera y menú ===== -->
+        <header class="navbarra">
+            <a href="#inicio" class="logo">
+                conecta <img src="imagenes/corazon.png" alt="corazón" height="60" width="60">
+            </a>
+
+            <nav class="nav-links">
+                <a href="#inicio">Inicio</a>
+                <a href="#perfiles">Perfiles</a>
+                <a href="#coincidencias">Coincidencias</a>
+                <a href="#registro">Registro</a>
+                <a href="#chat">Chat</a>
+                <a href="#perfiles2">Historias</a>
+                <a href="#sobrenosotros">Sobre nosotros</a>
+            </nav>
+        </header>
+
+        <main>
+            <!-- ===== Portada ===== -->
+            <section class="portada" id="inicio">
+                <div class="contenido">
+                    <p class="cabeza">
+                        Personas reales en espíritu. Perfiles ficticios.
+                    </p>
+
+                    <h1>
+                        Una conversación.<br>
+                        Mil posibilidades <span class="mensaje">.</span>
+                    </h1>
+
+                    <h2>
+                        Los intereses comunes son solo el principio.
+                    </h2>
+
+                    <p class="descripcion2">
+                        Descubre personas con las que compartir aficiones,
+                        nuevas ideas y pequeños planes. Conoce nuestros
+                        perfiles y encuentra historias que despierten
+                        tu curiosidad.
+                    </p>
+
+                    <a href="#perfiles" class="btn">
+                        Explorar perfiles ↓
+                    </a>
+
+                    <p class="pie">
+                        Prototipo educativo · HTML5 + CSS3 + JavaScript · Mayores de 18 años
+                    </p>
+                </div>
+            </section>
+            <!-- ===== Tarjetas de perfiles y filtros ===== -->
+            <section class="perfil-seccion" id="perfiles">
+                <header class="seccion-header">
+                    <p class="cabeza">EMPIEZA POR LA CURIOSIDAD</p>
+                    <h1>Conoce la comunidad</h1>
+                    <p class="subtitulo">8 perfiles · muchas cosas en común</p>
+                </header>
+
+                <div class="filtros">
+                    <p>Filtra los perfiles por ciudad e interés. Puedes combinar ambas opciones sin salir de esta página.</p>
+
+                    <div class="filtros-campos">
+                        <label>
+                            Ciudad
+                            <select id="filtro-ciudad">
+                                <option value="">Todas las ciudades</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Interés
+                            <select id="filtro-interes">
+                                <option value="">Todos los intereses</option>
+                            </select>
+                        </label>
+
+                        <button type="button" id="filtro-reset" class="btn-secundario">Mostrar todos</button>
+                    </div>
+
+                    <p class="filtros-contador" id="filtro-contador">Mostrando 8 perfiles</p>
+                </div>
+
+                <div class="perfil-grid">
+                    <article class="perfil-carta">
+                        <img
+                            loading="lazy"
+                            src="imagenes/perfil-1.jpg"
+                            alt="Alba, perfil de mujer"
+                            class="perfil-imagen"
+                        >
+
+                        <div class="perfil-contenido">
+                            <p class="ciudad">Madrid</p>
+                            <h2>Alba <span>26 años</span></h2>
+
+                            <p class="descripcion">
+                                Me encanta descubrir cafeterías y perderme entre libros.
+                                Busco compartir planes tranquilos y buenas conversaciones.
+                            </p>
+
+                            <div class="gustos">
+                                <span>Lectura</span>
+                                <span>Café</span>
+                                <span>Fotografía</span>
+                            </div>
+
+                            <a href="#alba" class="perfil-boton">
+                                Conocer mejor ↗
+                            </a>
+
+                            <div class="me-gusta">
+                                <label class="me-gusta-boton">
+                                    <input type="checkbox"> Me gusta
+                                </label>
+                                <p>Selección temporal: no se guarda ni calcula coincidencias.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta">
+                        <img
+                            loading="lazy"
+                            src="imagenes/perfil-2.jpg"
+                            alt="Sebastián, perfil de hombre"
+                            class="perfil-imagen"
+                        >
+
+                        <div class="perfil-contenido">
+                            <p class="ciudad">Valencia</p>
+                            <h2>Sebastián <span>29 años</span></h2>
+
+                            <p class="descripcion">
+                                Disfruto del mar y de cocinar para mis amigos.
+                                Siempre tengo una receta nueva pendiente de probar.
+                            </p>
+
+                            <div class="gustos">
+                                <span>Cocina</span>
+                                <span>Playa</span>
+                                <span>Música</span>
+                            </div>
+
+                            <a href="#sebastian" class="perfil-boton">
+                                Conocer mejor ↗
+                            </a>
+
+                            <div class="me-gusta">
+                                <label class="me-gusta-boton">
+                                    <input type="checkbox"> Me gusta
+                                </label>
+                                <p>Selección temporal: no se guarda ni calcula coincidencias.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta">
+                        <img
+                            loading="lazy"
+                            src="imagenes/perfil-3.jpg"
+                            alt="Lucía, perfil de mujer"
+                            class="perfil-imagen"
+                        >
+
+                        <div class="perfil-contenido">
+                            <p class="ciudad">Sevilla</p>
+                            <h2>Lucía <span>24 años</span></h2>
+
+                            <p class="descripcion">
+                                Soy curiosa y creativa, y disfruto visitando exposiciones.
+                                Una escapada improvisada siempre me parece un buen plan.
+                            </p>
+
+                            <div class="gustos">
+                                <span>Arte</span>
+                                <span>Viajes</span>
+                                <span>Cine</span>
+                            </div>
+
+                            <a href="#lucia" class="perfil-boton">
+                                Conocer mejor ↗
+                            </a>
+
+                            <div class="me-gusta">
+                                <label class="me-gusta-boton">
+                                    <input type="checkbox"> Me gusta
+                                </label>
+                                <p>Selección temporal: no se guarda ni calcula coincidencias.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta">
+                        <img
+                            loading="lazy"
+                            src="imagenes/perfil-4.jpg"
+                            alt="Marcos, perfil de hombre"
+                            class="perfil-imagen">
+
+                        <div class="perfil-contenido">
+                            <p class="ciudad">Bilbao</p>
+                            <h2>Marcos <span>31 años</span></h2>
+
+                            <p class="descripcion">
+                                Me gusta caminar por la montaña y descubrir nuevas rutas.
+                                También disfruto de una tarde de juegos de mesa.
+                            </p>
+
+                            <div class="gustos">
+                                <span>Senderismo</span>
+                                <span>Juegos</span>
+                                <span>Naturaleza</span>
+                            </div>
+
+                            <a href="#marcos" class="perfil-boton">
+                                Conocer mejor ↗
+                            </a>
+
+                            <div class="me-gusta">
+                                <label class="me-gusta-boton">
+                                    <input type="checkbox"> Me gusta
+                                </label>
+                                <p>Selección temporal: no se guarda ni calcula coincidencias.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta">
+                        <img
+                            loading="lazy"
+                            src="imagenes/perfil-5.jpg"
+                            alt="Nora, perfil de mujer"
+                            class="perfil-imagen">
+
+                        <div class="perfil-contenido">
+                            <p class="ciudad">Barcelona</p>
+                            <h2>Nora <span>27 años</span></h2>
+
+                            <p class="descripcion">
+                                La música me acompaña en cada momento del día.
+                                Disfruto bailando y aprendiendo cosas nuevas.
+                            </p>
+
+                            <div class="gustos">
+                                <span>Baile</span>
+                                <span>Música</span>
+                                <span>Idiomas</span>
+                            </div>
+
+                            <a href="#nora" class="perfil-boton">
+                                Conocer mejor ↗
+                            </a>
+
+                            <div class="me-gusta">
+                                <label class="me-gusta-boton">
+                                    <input type="checkbox"> Me gusta
+                                </label>
+                                <p>Selección temporal: no se guarda ni calcula coincidencias.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta">
+                        <img
+                            loading="lazy"
+                            src="imagenes/perfil-6.jpg"
+                            alt="Álex, perfil de hombre"
+                            class="perfil-imagen">
+
+                        <div class="perfil-contenido">
+                            <p class="ciudad">Zaragoza</p>
+                            <h2>Álex <span>28 años</span></h2>
+
+                            <p class="descripcion">
+                                Me apasionan la tecnología y las historias de ciencia ficción.
+                                Me apunto a explorar la ciudad en bicicleta.
+                            </p>
+
+                            <div class="gustos">
+                                <span>Tecnología</span>
+                                <span>Bicicleta</span>
+                                <span>Ciencia ficción</span>
+                            </div>
+
+                            <a href="#alex" class="perfil-boton">
+                                Conocer mejor ↗
+                            </a>
+
+                            <div class="me-gusta">
+                                <label class="me-gusta-boton">
+                                    <input type="checkbox"> Me gusta
+                                </label>
+                                <p>Selección temporal: no se guarda ni calcula coincidencias.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta">
+                        <img
+                            loading="lazy"
+                            src="imagenes/perfil-7.jpg"
+                            alt="Salvatore, perfil de hombre"
+                            class="perfil-imagen">
+
+                        <div class="perfil-contenido">
+                            <p class="ciudad">Barcelona</p>
+                            <h2>Salvatore <span>27 años</span></h2>
+
+                            <p class="descripcion">
+                                Disfruto de la buena música y si es en buena compañía mejor.
+                                Me encanta conocer lugares nuevos y diferentes culturas.
+                            </p>
+
+                            <div class="gustos">
+                                <span>Música</span>
+                                <span>Correr</span>
+                                <span>Viajes</span>
+                            </div>
+
+                            <a href="#salvatore" class="perfil-boton">
+                                Conocer mejor ↗
+                            </a>
+
+                            <div class="me-gusta">
+                                <label class="me-gusta-boton">
+                                    <input type="checkbox"> Me gusta
+                                </label>
+                                <p>Selección temporal: no se guarda ni calcula coincidencias.</p>
+                            </div>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta">
+                        <img
+                            loading="lazy"
+                            src="imagenes/perfil-8.jpg"
+                            alt="Gaia, perfil de mujer"
+                            class="perfil-imagen">
+
+                        <div class="perfil-contenido">
+                            <p class="ciudad">La Coruña</p>
+                            <h2>Gaia <span>23 años</span></h2>
+
+                            <p class="descripcion">
+                                Apasionada de la lectura, sobre todo de las historias de amor.
+                                Me encanta patinar y la sensación de libertad que da.
+                            </p>
+
+                            <div class="gustos">
+                                <span>Lectura</span>
+                                <span>Patinar</span>
+                                <span>Dibujar</span>
+                            </div>
+
+                            <a href="#gaia" class="perfil-boton">
+                                Conocer mejor ↗
+                            </a>
+
+                            <div class="me-gusta">
+                                <label class="me-gusta-boton">
+                                    <input type="checkbox"> Me gusta
+                                </label>
+                                <p>Selección temporal: no se guarda ni calcula coincidencias.</p>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <div class="pagina-footer"></div>
+            </section>
+
+            <!-- ===== Coincidencia de ejemplo ===== -->
+            <section class="bloque" id="coincidencias">
+                <p class="cabeza">Ejemplo de coincidencia</p>
+                <h1>Coincidencias entre perfiles</h1>
+                <p class="bloque-intro">
+                    Esta sección muestra una coincidencia de ejemplo basada en intereses compartidos.
+                    No se calcula a partir de los corazones seleccionados ni de los datos del formulario.
+                </p>
+
+                <div class="coincidencia">
+                    <h2>♥ Sebastián y Nora</h2>
+                    <p>
+                        <strong>Interés común: Música.</strong>
+                        Sebastián (Valencia) y Nora (Barcelona) incluyen la música entre sus aficiones.
+                    </p>
+                    <div class="coincidencia-botones">
+                        <a href="#sebastian" class="btn">Ver a Sebastián</a>
+                        <a href="#nora" class="btn">Ver a Nora</a>
+                    </div>
+                </div>
+
+                <p class="bloque-nota">
+                    Una aplicación real necesitaría programación y almacenamiento para detectar coincidencias automáticamente.
+                </p>
+            </section>
+
+            <!-- ===== Formulario de registro ===== -->
+            <section class="bloque" id="registro">
+                <p class="cabeza">Registro de demostración</p>
+                <h1>Diseña tu perfil</h1>
+                <p class="bloque-intro">
+                    Este formulario comprueba los campos con validación HTML. No crea cuentas ni guarda
+                    o transmite tus datos. Utiliza datos inventados.
+                </p>
+
+                <form id="form-registro" class="registro">
+                    <div class="registro-campos">
+                        <label>
+                            Nombre ficticio
+                            <input type="text" name="nombre" required minlength="2" maxlength="30">
+                        </label>
+
+                        <label>
+                            Edad
+                            <input type="number" name="edad" required min="18" max="99">
+                        </label>
+
+                        <label>
+                            Ciudad
+                            <select name="ciudad" required>
+                                <option value="">Selecciona una ciudad</option>
+                                <option>Madrid</option>
+                                <option>Barcelona</option>
+                                <option>Valencia</option>
+                                <option>Sevilla</option>
+                                <option>Bilbao</option>
+                                <option>Zaragoza</option>
+                                <option>La Coruña</option>
+                                <option>Otra</option>
+                            </select>
+                        </label>
+
+                        <label>
+                            Correo de ejemplo
+                            <input type="email" name="correo" required placeholder="perfil@example.com">
+                        </label>
+
+                        <label>
+                            Interés principal
+                            <select name="interes" required>
+                                <option value="">Selecciona un interés</option>
+                                <option>Música</option>
+                                <option>Lectura</option>
+                                <option>Cocina</option>
+                                <option>Arte</option>
+                                <option>Viajes</option>
+                                <option>Senderismo</option>
+                                <option>Tecnología</option>
+                                <option>Baile</option>
+                            </select>
+                        </label>
+
+                        <label class="registro-presentacion">
+                            Presentación
+                            <textarea name="presentacion" rows="3" maxlength="300"></textarea>
+                        </label>
+                    </div>
+
+                    <label class="registro-check">
+                        <input type="checkbox" name="acepto" required>
+                        Entiendo que este registro es una demostración con datos ficticios.
+                    </label>
+
+                    <div class="registro-botones">
+                        <button type="submit" class="btn">Comprobar formulario</button>
+                        <button type="reset" class="btn-secundario">Limpiar</button>
+                    </div>
+
+                    <p class="registro-ayuda">
+                        Si falta información o no es válida, el navegador señalará el campo.
+                        Cuando todos los campos sean válidos, se mostrará una confirmación local debajo.
+                    </p>
+
+                    <p class="registro-resultado" id="registro-resultado" aria-live="polite">
+                        La confirmación aparecerá aquí cuando compruebes un formulario válido.
+                    </p>
+                </form>
+            </section>
+
+            <!-- ===== Chat ficticio ===== -->
+            <section class="bloque" id="chat">
+                <p class="cabeza">Conversación ficticia</p>
+                <h1>Chat de ejemplo con Alba</h1>
+                <p class="bloque-intro">Los mensajes son ejemplos escritos de antemano. El borrador no se envía.</p>
+
+                <div class="chat">
+                    <p class="msg msg-ella">Alba: ¡Hola! ¿También te gusta la fotografía?</p>
+                    <p class="msg msg-tu">Tú: Sí, me encanta pasear y fotografiar la ciudad.</p>
+                    <p class="msg msg-ella">Alba: ¡Qué buen plan! ¿Qué te apetece compartir?</p>
+
+                    <p>Elige una respuesta preparada:</p>
+                    <div class="chat-botones">
+                        <button type="button" class="btn" data-respuesta="resp-cafe">Un café</button>
+                        <button type="button" class="btn" data-respuesta="resp-paseo">Un paseo</button>
+                    </div>
+
+                    <div class="chat-respuesta" id="resp-cafe">
+                        <h2>Respuesta: un café</h2>
+                        <p class="msg msg-tu">Tú: ¿Tomamos un café?</p>
+                        <p class="msg msg-ella">Alba: ¡Me parece un buen plan!</p>
+                    </div>
+
+                    <div class="chat-respuesta" id="resp-paseo">
+                        <h2>Respuesta: un paseo</h2>
+                        <p class="msg msg-tu">Tú: ¿Damos un paseo con la cámara?</p>
+                        <p class="msg msg-ella">Alba: ¡Podemos descubrir sitios nuevos!</p>
+                    </div>
+
+                    <label class="chat-borrador">
+                        Tu borrador (no se envía):
+                        <textarea rows="3" placeholder="Escribe un texto de prueba."></textarea>
+                    </label>
+                    <p class="registro-ayuda">Chat de demostración: las respuestas no se generan ni se envían.</p>
+                </div>
+            </section>
+
+            <!-- ===== Fichas completas de cada perfil ===== -->
+            <section class="perfil-seccion2" id="perfiles2">
+                <header class="seccion-header2">
+                    <p class="cabeza">Más allá de una tarjeta</p>
+                    <h1>Cada persona tiene una historia</h1>
+                    <p class="subtitulo">
+                        Conoce un poco más sobre los intereses y los planes de cada perfil.
+                    </p>
+                </header>
+
+                <div class="perfil-grid2">
+                    <article class="perfil-carta2" id="alba">
+                        <img loading="lazy" src="imagenes/perfil-1.jpg"
+                            alt="Alba, perfil de mujer"
+                            class="perfil-imagen2">
+
+                        <div class="perfil-contenido2">
+                            <p class="ciudad">Madrid</p>
+                            <h2>Alba <span>26 años</span></h2>
+
+                            <p class="descripcion2">
+                                Me encanta descubrir cafeterías y perderme entre libros.
+                                Busco compartir planes tranquilos y buenas conversaciones.
+                            </p>
+
+                            <a href="#perfiles" class="perfil-boton2">Volver a Perfiles ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta2" id="sebastian">
+                        <img loading="lazy" src="imagenes/perfil-2.jpg"
+                            alt="Sebastián, perfil de hombre"
+                            class="perfil-imagen2">
+
+                        <div class="perfil-contenido2">
+                            <p class="ciudad">Valencia</p>
+                            <h2>Sebastián <span>29 años</span></h2>
+
+                            <p class="descripcion2">
+                                Disfruto del mar y de cocinar para mis amigos.
+                                Siempre tengo una receta nueva pendiente de probar.
+                            </p>
+
+                            <a href="#perfiles" class="perfil-boton2">Volver a Perfiles ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta2" id="lucia">
+                        <img loading="lazy" src="imagenes/perfil-3.jpg"
+                            alt="Lucía, perfil de mujer"
+                            class="perfil-imagen2">
+
+                        <div class="perfil-contenido2">
+                            <p class="ciudad">Sevilla</p>
+                            <h2>Lucía <span>24 años</span></h2>
+
+                            <p class="descripcion2">
+                                Soy curiosa y creativa, y disfruto visitando exposiciones.
+                                Una escapada improvisada siempre me parece un buen plan.
+                            </p>
+
+                            <a href="#perfiles" class="perfil-boton2">Volver a Perfiles ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta2" id="marcos">
+                        <img loading="lazy" src="imagenes/perfil-4.jpg"
+                            alt="Marcos, perfil de hombre"
+                            class="perfil-imagen2">
+
+                        <div class="perfil-contenido2">
+                            <p class="ciudad">Bilbao</p>
+                            <h2>Marcos <span>31 años</span></h2>
+
+                            <p class="descripcion2">
+                                Me gusta caminar por la montaña y descubrir nuevas rutas.
+                                También disfruto de una tarde de juegos de mesa.
+                            </p>
+
+                            <a href="#perfiles" class="perfil-boton2">Volver a Perfiles ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta2" id="nora">
+                        <img loading="lazy" src="imagenes/perfil-5.jpg"
+                            alt="Nora, perfil de mujer"
+                            class="perfil-imagen2">
+
+                        <div class="perfil-contenido2">
+                            <p class="ciudad">Barcelona</p>
+                            <h2>Nora <span>27 años</span></h2>
+
+                            <p class="descripcion2">
+                                La música me acompaña en cada momento del día.
+                                Disfruto bailando y aprendiendo cosas nuevas.
+                            </p>
+
+                            <a href="#perfiles" class="perfil-boton2">Volver a Perfiles ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta2" id="alex">
+                        <img loading="lazy" src="imagenes/perfil-6.jpg"
+                            alt="Álex, perfil de hombre"
+                            class="perfil-imagen2">
+
+                        <div class="perfil-contenido2">
+                            <p class="ciudad">Zaragoza</p>
+                            <h2>Álex <span>28 años</span></h2>
+
+                            <p class="descripcion2">
+                                Me apasionan la tecnología y las historias de ciencia ficción.
+                                Me apunto a explorar la ciudad en bicicleta.
+                            </p>
+
+                            <a href="#perfiles" class="perfil-boton2">Volver a Perfiles ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta2" id="salvatore">
+                        <img loading="lazy" src="imagenes/perfil-7.jpg"
+                            alt="Salvatore, perfil de hombre"
+                            class="perfil-imagen2">
+
+                        <div class="perfil-contenido2">
+                            <p class="ciudad">Barcelona</p>
+                            <h2>Salvatore <span>27 años</span></h2>
+
+                            <p class="descripcion2">
+                                Disfruto de la buena música y, si es en buena compañía,
+                                mucho mejor. Me encanta conocer lugares nuevos y
+                                descubrir diferentes culturas.
+                            </p>
+
+                            <a href="#perfiles" class="perfil-boton2">Volver a Perfiles ↗</a>
+                        </div>
+                    </article>
+
+                    <article class="perfil-carta2" id="gaia">
+                        <img loading="lazy" src="imagenes/perfil-8.jpg"
+                            alt="Gaia, perfil de mujer"
+                            class="perfil-imagen2">
+
+                        <div class="perfil-contenido2">
+                            <p class="ciudad">La Coruña</p>
+                            <h2>Gaia <span>23 años</span></h2>
+
+                            <p class="descripcion2">
+                                Apasionada de la lectura, sobre todo de las historias
+                                de amor. Me encanta patinar y disfrutar de la sensación
+                                de libertad que transmite.
+                            </p>
+
+                            <a href="#perfiles" class="perfil-boton2">Volver a Perfiles ↗</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- ===== Sobre nosotros ===== -->
+            <section class="portada2" id="sobrenosotros">
+                <div class="contenido">
+                    <p class="cabeza">
+                        sobre nosotros
+                    </p>
+
+                    <h1>
+                        Una conversación.<br>
+                        Mil posibilidades <span class="mensaje">.</span>
+                    </h1>
+
+                    <h2>
+                        Conectar empieza por compartir.
+                    </h2>
+
+                    <p class="descripcion2">
+                        CONECTA es un proyecto educativo desarrollado por una pareja de diseñadores/programadores web. Esta tercera versión presenta la estructura y el diseño de una página de contactos mediante HTML5, CSS3 y JavaScript (para filtros y formulario).
+                    </p>
+
+                    <p class="descripcion2">
+                        Queremos dar protagonismo a las historias y a los intereses de cada persona, con un diseño claro, cercano y fácil de explorar.
+                    </p>
+
+                    <p class="descripcion2">
+                        Todos los perfiles, sus datos y las ilustraciones son ficticios. Esta V3 incorpora registro demostrativo, chat ficticio, filtros combinables en esta misma página, corazones seleccionables y un ejemplo de coincidencia. No crea cuentas, no envía mensajes, no guarda preferencias ni calcula coincidencias automáticamente.
+                    </p>
+
+                    <a href="#inicio" class="btn">
+                        Volver a inicio ↑
+                    </a>
+                </div>
+            </section>
+        </main>
+
+        <!-- ===== Pie de página ===== -->
+        <footer class="conecta-footer">
+            <div class="logo">
+                <h1>conecta</h1>
+                <img src="imagenes/corazon.png" alt="corazón" height="60" width="60">
+            </div>
+
+            <p>
+                Autoría: Camilo Cubillos y Marco Ferrara · 2026
+            </p>
+
+            <p>
+                Proyecto educativo · Versión 3 · HTML5 + CSS3 + JavaScript (filtros y formulario)
+            </p>
+        </footer>
+        <script src="script.js"></script>
+    </body>
+</html>

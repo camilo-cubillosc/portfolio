@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Halloween 2026 - Archivo del Terror</title>
+
+    <meta name="description" content="Halloween 2026: catálogo de personajes de terror con buscador, filtro por categoría y colección de favoritos.">
+    <link rel="stylesheet" href="estilo.css">
+</head>
+
+<body>
+
+    <div class="barra">
+        EDICIÓN HALLOWEEN 2026 - ARCHIVO DEL TERROR
+    </div>
+
+    <!-- ===== Cabecera y menú ===== -->
+    <header>
+        <div class="logo">
+            <span>H26</span> HALLOWEEN
+        </div>
+
+        <nav>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#coleccion">Mi colección</a>
+            <a href="#archivo">Sobre el archivo</a>
+        </nav>
+    </header>
+
+    <!-- ===== Portada ===== -->
+    <section class="portada">
+
+        <div>
+            <p class="naranja">EDICIÓN HALLOWEEN / 2026</p>
+
+            <h1>
+                EL TERROR TIENE<br>
+                <span class="naranja">MUCHAS CARAS.</span>
+            </h1>
+
+            <p>
+                Freddy, Jason, Slenderman. Explora los iconos
+                de la noche más oscura.
+            </p>
+
+            <a href="#catalogo" class="boton">
+                EXPLORAR PERSONAJES →
+            </a>
+        </div>
+
+        <div class="fecha">
+            <p>LA NOCHE SE ACERCA</p>
+            <h2>31 OCT</h2>
+            <p>Halloween 2026</p>
+        </div>
+
+    </section>
+
+    <main class="contenido">
+        <!-- ===== Barra lateral ===== -->
+        <aside>
+
+                <h2>Explorar</h2>
+
+                <h3>TIPO DE TERROR</h3>
+
+                <p>Todos los personajes <span class="naranja">8</span></p>
+                <p>Slasher <span class="naranja">5</span></p>
+                <p>Sobrenatural <span class="naranja">2</span></p>
+                <p>Leyenda digital <span class="naranja">1</span></p>
+
+                <h3>TU SELECCIÓN</h3>
+
+                <a href="#coleccion" class="boton-coleccion">
+                    ♡ Mi colección: <span id="cantidad">0</span>
+                </a>
+
+                <p>Guarda tus personajes favoritos para añadirlos a tu colección.</p>
+
+                <hr>
+
+                <h3>EDICIÓN 2026</h3>
+
+                <p>Diseño y desarrollo por</p>
+
+                <strong>Camilo Cubillos</strong>
+
+            </aside>
+
+
+        <section class="catalogo" id="catalogo">
+
+            <p class="subtitulo">EL ARCHIVO</p>
+
+            <h2>Personajes de Halloween</h2>
+
+            <p class="descripcion">
+                Ocho figuras emblemáticas del terror y la fantasía oscura.
+            </p>
+
+            <div class="filtros">
+
+                <label for="busqueda">BUSCAR PERSONAJE</label>
+                <input type="text" id="busqueda"
+                    placeholder="Escribe un nombre...">
+
+                <label for="categoria">FILTRAR CATEGORÍA</label>
+                <select id="categoria">
+                    <option value="todos">Todas las categorías</option>
+                    <option value="slasher">Slasher</option>
+                    <option value="sobrenatural">Sobrenatural</option>
+                    <option value="digital">Leyenda digital</option>
+                </select>
+
+                <button type="button" class="boton" id="aplicar">APLICAR FILTROS</button>
+
+                <button type="button" class="boton" id="restablecer">RESTABLECER</button>
+
+            </div>
+
+            <p class="sin-resultados" id="sinResultados" hidden>No hay personajes que coincidan con tu búsqueda.</p>
+
+            <div class="categoria">
+
+                <p class="subtitulo">05 / EL TERROR QUE NUNCA DESCANSA</p>
+                <h2>Slasher</h2>
+
+                <div class="tarjetas">
+
+                    <div class="tarjeta" data-categoria="slasher">
+                        <img loading="lazy" src="imagenes/jason-voorhees.webp" alt="Jason">
+                        <p class="tipo">Slasher / Halloween 2026</p>
+                        <h3>Jason Voorhees</h3>
+                        <p>Viernes 13</p>
+                        <p class="ficha" hidden>Primera aparición: 1980. El asesino de Crystal Lake, reconocible por su máscara de hockey.</p>
+                        <div class="acciones">
+                            <button type="button" class="ver-ficha">VER FICHA</button>
+                            <button type="button" class="guardar">♡ Guardar</button>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta" data-categoria="slasher">
+                        <img loading="lazy" src="imagenes/michael-myers.webp" alt="Michael Myers">
+                        <p class="tipo">Slasher / Halloween 2026</p>
+                        <h3>Michael Myers</h3>
+                        <p>Halloween</p>
+                        <p class="ficha" hidden>Primera aparición: 1978. El asesino silencioso de Haddonfield, creado por John Carpenter.</p>
+                        <div class="acciones">
+                            <button type="button" class="ver-ficha">VER FICHA</button>
+                            <button type="button" class="guardar">♡ Guardar</button>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta" data-categoria="slasher">
+                        <img loading="lazy" src="imagenes/ghostface.webp" alt="Ghostface">
+                        <p class="tipo">Slasher / Halloween 2026</p>
+                        <h3>Ghostface</h3>
+                        <p>Scream</p>
+                        <p class="ficha" hidden>Primera aparición: 1996. Una máscara blanca que en cada película lleva alguien distinto.</p>
+                        <div class="acciones">
+                            <button type="button" class="ver-ficha">VER FICHA</button>
+                            <button type="button" class="guardar">♡ Guardar</button>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta" data-categoria="slasher">
+                        <img loading="lazy" src="imagenes/leatherface.webp" alt="Leatherface">
+                        <p class="tipo">Slasher / Halloween 2026</p>
+                        <h3>Leatherface</h3>
+                        <p>La matanza de Texas</p>
+                        <p class="ficha" hidden>Primera aparición: 1974. Lleva una máscara de piel y una motosierra.</p>
+                        <div class="acciones">
+                            <button type="button" class="ver-ficha">VER FICHA</button>
+                            <button type="button" class="guardar">♡ Guardar</button>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta" data-categoria="slasher">
+                        <img loading="lazy" src="imagenes/billy-puppet.webp" alt="Billy">
+                        <p class="tipo">Slasher / Halloween 2026</p>
+                        <h3>Billy, la marioneta</h3>
+                        <p>Saw</p>
+                        <p class="ficha" hidden>Primera aparición: 2004. La marioneta con la que Jigsaw habla a sus víctimas.</p>
+                        <div class="acciones">
+                            <button type="button" class="ver-ficha">VER FICHA</button>
+                            <button type="button" class="guardar">♡ Guardar</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="categoria">
+
+                <p class="subtitulo">02 / DEL SUEÑO A LA PESADILLA</p>
+                <h2>Sobrenatural y fantasía oscura</h2>
+
+                <div class="tarjetas">
+
+                    <div class="tarjeta" data-categoria="sobrenatural">
+                        <img loading="lazy" src="imagenes/freddy-krueger.webp" alt="Freddy">
+                        <p class="tipo">Sobrenatural / Halloween 2026</p>
+                        <h3>Freddy Krueger</h3>
+                        <p>Pesadilla en Elm Street</p>
+                        <p class="ficha" hidden>Primera aparición: 1984. Ataca en los sueños con su guante de cuchillas.</p>
+                        <div class="acciones">
+                            <button type="button" class="ver-ficha">VER FICHA</button>
+                            <button type="button" class="guardar">♡ Guardar</button>
+                        </div>
+                    </div>
+
+                    <div class="tarjeta" data-categoria="sobrenatural">
+                        <img loading="lazy" src="imagenes/jack-skellington.webp" alt="Jack">
+                        <p class="tipo">Fantasía oscura / Halloween 2026</p>
+                        <h3>Jack Skellington</h3>
+                        <p>Pesadilla antes de Navidad</p>
+                        <p class="ficha" hidden>Primera aparición: 1993. El Rey Calabaza de la ciudad de Halloween.</p>
+                        <div class="acciones">
+                            <button type="button" class="ver-ficha">VER FICHA</button>
+                            <button type="button" class="guardar">♡ Guardar</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+            <div class="categoria">
+
+                <p class="subtitulo">01 / DEL FOLCLORE DE INTERNET</p>
+                <h2>Leyenda digital</h2>
+
+                <div class="tarjetas">
+
+                    <div class="tarjeta" data-categoria="digital">
+                        <img loading="lazy" src="imagenes/slenderman.webp" alt="Slenderman">
+                        <p class="tipo">Leyenda digital / Halloween 2026</p>
+                        <h3>Slenderman</h3>
+                        <p>Slender Man</p>
+                        <p class="ficha" hidden>Primera aparición: 2009. Nació en un foro de internet: una figura alta, sin rostro y con traje.</p>
+                        <div class="acciones">
+                            <button type="button" class="ver-ficha">VER FICHA</button>
+                            <button type="button" class="guardar">♡ Guardar</button>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- ===== Mi colección ===== -->
+    <section class="coleccion" id="coleccion">
+
+        <p class="subtitulo">TU ARCHIVO PERSONAL</p>
+
+        <h2>MI COLECCIÓN ❤️</h2>
+
+        <p>
+            Personajes seleccionados:
+            <strong id="totalColeccion">0</strong>
+        </p>
+
+        <p id="listaColeccion">
+            Todavía no has añadido personajes.
+        </p>
+
+        <p>
+            Tu colección es temporal: se vacía al recargar la página.
+        </p>
+
+        <a href="#catalogo" class="naranja">
+            VOLVER A LOS PERSONAJES ↑
+        </a>
+
+    </section>
+
+    <!-- ===== Sobre el archivo ===== -->
+    <section class="informacion" id="archivo">
+
+        <p class="subtitulo">SOBRE EL ARCHIVO</p>
+
+        <h2>LA NOCHE TIENE UNA HISTORIA.</h2>
+
+        <p>
+            Halloween 2026 es un catálogo independiente de personajes
+            de terror y fantasía oscura. Explora las categorías,
+            consulta los detalles de cada personaje y crea una
+            colección personal.
+        </p>
+
+        <p>
+            Proyecto de demostración web desarrollado con HTML,
+            CSS y JavaScript.
+        </p>
+
+    </section>
+
+    <!-- ===== Pie de página ===== -->
+    <footer>
+
+        <h3>HALLOWEEN <span class="naranja">2026</span></h3>
+
+        <p>Diseñado y desarrollado para el archivo del terror.</p>
+
+        <p>© 2026 - Todos los derechos reservados.</p>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

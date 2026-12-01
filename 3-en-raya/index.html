@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="3 en Raya contra la CPU, hecho con HTML, CSS y JavaScript.">
+    <title>3 en Raya</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <!-- Título, jugadores, marcador y mensaje de turno -->
+    <section class="size">
+        <h1>3 en Raya</h1>
+
+        <div class="jugadores">
+            <p>
+                Usuario: <span class="azul">X</span>
+                CPU: <span class="rojo">O</span>
+            </p>
+        </div>
+
+        <div class="marcador">
+            <div class="puntos">
+                Victorias Usuario
+                <span class="numero azul" id="victoriasUsuario">0</span>
+            </div>
+            <div class="puntos">
+                Victorias CPU
+                <span class="numero rojo" id="victoriasCPU">0</span>
+            </div>
+        </div>
+
+        <div class="mensaje" id="mensaje">
+            Tu turno: X
+        </div>
+    </section>
+
+    <!-- Tablero: 9 casillas -->
+    <section>
+        <div class="contenedor">
+            <button type="button" class="casillas"></button>
+            <button type="button" class="casillas"></button>
+            <button type="button" class="casillas"></button>
+            <button type="button" class="casillas"></button>
+            <button type="button" class="casillas"></button>
+            <button type="button" class="casillas"></button>
+            <button type="button" class="casillas"></button>
+            <button type="button" class="casillas"></button>
+            <button type="button" class="casillas"></button>
+        </div>
+    </section>
+
+    <button type="button" class="reiniciar" id="reiniciar">Reiniciar</button>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Piedra, papel o tijera contra la CPU, con marcador. Hecho con HTML, CSS y JavaScript.">
+    <title>Piedra, papel o tijera</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <main class="juego">
+        <h1>Piedra, papel o tijera</h1>
+        <p class="ayuda">Elige tu jugada. La CPU elige la suya al azar.</p>
+
+        <!-- Botones de jugada: cada uno guarda su jugada en data-jugada -->
+        <div class="jugadas">
+            <button type="button" class="jugada" data-jugada="Piedra">✊ Piedra</button>
+            <button type="button" class="jugada" data-jugada="Papel">✋ Papel</button>
+            <button type="button" class="jugada" data-jugada="Tijera">✌️ Tijera</button>
+        </div>
+
+        <!-- Lo que ha sacado cada uno en la última ronda -->
+        <div class="ronda">
+            <p>Tú: <span id="jugadaUsuario">—</span></p>
+            <p>CPU: <span id="jugadaCPU">—</span></p>
+        </div>
+
+        <p class="resultado" id="resultado">Elige una jugada para empezar.</p>
+
+        <!-- Marcador -->
+        <div class="marcador">
+            <div class="puntos">
+                Tú
+                <span class="numero" id="victoriasUsuario">0</span>
+            </div>
+            <div class="puntos">
+                Empates
+                <span class="numero" id="empates">0</span>
+            </div>
+            <div class="puntos">
+                CPU
+                <span class="numero" id="victoriasCPU">0</span>
+            </div>
+        </div>
+
+        <button type="button" class="reiniciar" id="reiniciar">Nueva partida</button>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

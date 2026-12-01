@@ -1,0 +1,503 @@
+/* ---------- Base ---------- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eeeae5;
+    color: #171717;
+    width: 100%;
+    overflow-x: hidden;
+    
+}
+
+html {
+    scroll-behavior: smooth;
+    width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.cabecera {
+    text-align: center;
+    background-color: red;
+    color: white;
+    font-weight: bold;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+/* ---------- Cabecera y menú ---------- */
+header {
+    min-height: 112px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    background-color: #111111;
+}
+
+.logo :hover {
+    color: red;
+}
+
+.logo {
+    text-align: center;
+    color: white;
+    line-height: 0.7;
+    font-weight: bold;
+}
+
+.logo .logo-nombre {
+    font-family: Impact, "Arial Black", sans-serif;
+    font-size: 50px;
+    font-weight: 900;
+    margin: 0;
+    letter-spacing: -0.2px;
+    color: white;
+}
+
+.logo p {
+    
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 5px;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+nav a {
+    font-size: 13px;
+    transition: 0.3s;
+    color: white;
+}
+
+nav a:hover {
+    color: #ed1d24;
+    border-color: 1px solid red;
+}
+
+.boton {
+    background-color: #ed1d24;
+    color: white;
+    padding: 12px 18px;
+    display: inline-block;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background-color: #a90000;
+    transform: translateY(-2px);
+}
+
+/* ---------- Portada ---------- */
+.hero {
+    min-height: 470px;
+    padding: 70px 8% 30px;
+    color: white;
+    background-image: url("imagenes/universo.jpg");
+    background-size: cover;
+    background-position: center;
+    width: 100%;
+    margin: auto;
+}
+.hero-content {
+    background-color: #111111dc;
+    width: 100%;
+    padding: 20px;
+}
+
+
+
+
+
+.hero h1 {
+    font-size: 48px;
+    max-width: 550px;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.hero-content p {
+    max-width: 550px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+}
+
+
+
+
+/* ---------- Franja de palabras ---------- */
+.franja {
+    background-color: #ed1d24;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    letter-spacing: 4px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    text-transform: uppercase;
+    font-size: 14px;
+  
+}
+
+/* ---------- Presentación ---------- */
+.presentacion {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.numero {
+    color: #ed1d24;
+    font-size: 12px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.presentacion h2,
+.personajes h2,
+.comics h2 {
+    font-size: 30px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 6px;    
+}
+
+.presentacion h3 {
+    font-size: 20px;
+    text-transform: uppercase;
+    margin-bottom: 15px;
+    padding: 6px;  
+    line-height: 40px;
+}
+
+.presentacion p {
+    max-width: 1200px;
+    margin: 15px auto 25px;
+    line-height: 1.7;
+    color: #555; 
+    margin-bottom: 50px;
+}
+
+.enlace  {
+    color: #e40c0c;
+    font-size: 12px;
+    font-weight: bold;
+    border-bottom: 1px solid #ed1d24;
+    padding-bottom: 5px;
+    margin-right: 20px;
+    margin: 10px;
+}
+
+/* ---------- Tarjetas de personajes ---------- */
+.personajes {
+    padding: 50px 10%;
+    text-align: center;
+    border-top: 1px solid #ccc;
+}
+
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    width: 100%;
+    max-width: 800px;
+    margin: 50px auto;
+}
+
+.tarjeta {
+    background: white;
+    text-align: left;
+    border-bottom: 3px solid #111;
+    transition: 0.3s;
+}
+
+.tarjeta:hover {
+    transform: translateY(-7px);
+}
+
+.tarjeta img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+}
+
+.tarjeta-contenido {
+    padding: 10px;
+}
+
+.tarjeta-contenido a:hover {
+    color: red
+}
+
+.tarjeta small {
+    color: #ed1d24;
+    font-weight: bold;
+}
+
+.tarjeta h3 {
+    margin: 10px 0;
+    font-size: 19px;
+}
+
+.tarjeta p {
+    color: #666;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+
+
+     
+
+/* ---------- Fichas de cada personaje ---------- */
+.detalles {
+    padding: 20px 10% 60px;
+}
+
+.detalle {
+    background: white;
+    border-top: 3px solid #ed1d24;
+    padding: 30px;
+    margin-bottom: 20px;
+    scroll-margin-top: 20px;
+}
+
+.detalle small {
+    color: #ed1d24;
+    font-weight: bold;
+}
+
+.detalle h3 {
+    font-size: 25px;
+    margin: 12px 0;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.detalle h4 {
+    font-size: 14px;
+    max-width: 1200px;
+}
+
+.detalle p {
+    color: #292828;
+    line-height: 1.7;
+    margin: 12px 0;
+    max-width: 850px;
+    font-size: 12PX;
+}
+
+
+
+/* ---------- Valores ---------- */
+.historias {
+    background: #111;
+    color: white;
+    padding: 75px 10%;
+
+}
+
+.historias h2 {
+    font-size: 30px;
+    text-transform: uppercase;
+    margin: 15px 0 35px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.rojo {
+    color: red;
+}
+
+.valores {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    margin-left: 16%;
+}
+
+.valor {
+    border-top: 1px solid gray;
+    padding-top: 20px;
+}
+
+.valor h4 {
+    color: #ed1d24;
+    margin-bottom: 5px;
+    font-size: 14px;
+}
+
+.valor p {
+    color: #ccc;
+    font-size: 13px;
+    line-height: 1.5;
+    margin: 0;
+    text-align: left;
+}
+
+/* ---------- Lecturas recomendadas ---------- */
+.comics {
+    padding: 70px 10%;
+    text-align: left;
+}
+
+.contenedor-comics {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 850px;
+    margin: 35px auto;
+    text-align: left;
+}
+
+.comic img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    margin-bottom: 20px;
+}
+
+.img :hover {
+    border: 2px solid red;
+    transform: scale(1.03);
+}
+
+.comic h3 {
+    margin: 12px 0;
+}
+
+.comic h3:hover {
+    color: red;
+}
+
+.comic p {
+    color: #666;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* ---------- Cierre ---------- */
+.final {
+    background: #ed1d24;
+    color: white;
+    padding: 40px 15px;
+    text-align: center;
+}
+
+.final h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+}
+
+.final a {
+    font-size: 12px;
+    text-decoration: underline;
+}
+
+.linea {
+    border: 0.5px solid gray;
+    width: 100%;
+    padding: 0px;
+    margin: 30px;
+}
+
+/* ---------- Pie de página ---------- */
+footer {
+    background: #111;
+    color: white;
+    padding: 40px 10%;
+    text-align: center;
+    align-items: center;
+}
+
+footer .logo {
+    margin-bottom: 20px;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 30px;
+    margin-top: 20px;
+}
+
+.nav {
+   justify-content: center;
+   margin-top: 30px;
+}
+
+strong {
+    color: white;
+}
+
+footer p {
+    color: #aaa;
+    font-size: 12px;
+    margin-top: 15px;
+    letter-spacing: 1px;
+}
+
+/* ---------- Logo y franja (antes eran <h1>; solo debe haber uno por página) ---------- */
+.logo .logo-nombre {
+    margin-bottom: 11px;
+}
+
+.franja-texto {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+/* ---------- Tableta y móvil ---------- */
+@media (max-width: 700px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 0;
+    }
+
+    .hero {
+        padding: 40px 5% 30px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+
+    .franja-texto {
+        font-size: 1.3em;
+    }
+
+    .presentacion,
+    .personajes,
+    .detalles,
+    .historias,
+    .comics {
+        padding-left: 5%;
+        padding-right: 5%;
+    }
+
+    .contenedor-tarjetas,
+    .valores,
+    .contenedor-comics {
+        grid-template-columns: 1fr;
+    }
+
+    .valores {
+        margin-left: 0;
+    }
+
+    .linea {
+        margin: 30px 0;
+    }
+}

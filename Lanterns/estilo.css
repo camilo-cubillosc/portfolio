@@ -1,0 +1,597 @@
+/* ---------- Base ---------- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+body {
+  margin: 0;
+  background: #06100c;
+  color: #e8ecdf;
+  font: 14px/1.65 Arial,Helvetica,sans-serif;
+}
+
+a {
+  color: #b8dc9b;
+}
+
+a:hover {
+  color: #e4ffd0;
+}
+
+a:focus-visible,summary:focus-visible {
+  outline: 2px solid #b8dc9b;
+  outline-offset: 5px;
+}
+
+p {
+  margin: 0 0 20px;
+}
+
+h1,h2,h3 {
+  margin: 0;
+  font-weight: 400;
+}
+
+h2 {
+  font: 32px/1.14 Georgia,'Times New Roman',serif;
+}
+
+h3 {
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+img {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+}
+
+.container {
+  width: 100%;
+  max-width: 1030px;
+  margin: 0 auto;
+}
+
+.skip {
+  display: block;
+  height: 24px;
+  text-align: center;
+  background: #102015;
+  font-size: 10px;
+  text-decoration: none;
+}
+
+/* ---------- Cabecera y menú ---------- */
+header {
+  border-bottom: 1px solid #2a392c;
+}
+
+nav {
+  height: 74px;
+  width: 100%;
+  max-width: 550px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 48px;
+}
+
+.logo {
+  font-size: 25px;
+  letter-spacing: 3px;
+  font-weight: 800;
+  text-decoration: none;
+}
+
+.nav-links {
+  display: flex;
+  gap: 28px;
+  align-items: center;
+  white-space: nowrap;
+  font-size: 12px;
+}
+
+.nav-links a {
+  color: #e8ecdf;
+  text-decoration: none;
+}
+
+.nav-links a:hover {
+  color: #e4ffd0;
+}
+
+.nav-links span {
+  color: #a4afa4;
+}
+
+/* ---------- Portada ---------- */
+.hero {
+  height: 570px;
+  position: relative;
+  background-image: linear-gradient(0deg,rgba(0,0,0,.16),transparent 50%),url('imagenes/portada.jpg');
+  background-position: center 48%;
+  background-size: cover;
+}
+
+.hero-panel {
+  position: absolute;
+  left: 50%;
+  margin-left: -540px;
+  top: 36px;
+  width: 505px;
+  padding: 30px 22px 26px;
+  background: #06100cf5;
+  border: 1px solid #2a392c;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 2.4px;
+  font-weight: bold;
+  color: #b8dc9b;
+  margin-bottom: 26px;
+}
+
+.hero h1 {
+  font-family: Impact,'Arial Narrow',sans-serif;
+  font-weight: 900;
+  font-stretch: condensed;
+  letter-spacing: -2px;
+  font-size: 100px;
+  line-height: 1;
+  margin: 32px 0 38px;
+}
+
+.hero .lead {
+  font: 27px/1.2 Georgia,serif;
+  margin-bottom: 22px;
+}
+
+.hero-panel>p:not(.eyebrow):not(.lead) {
+  font-size: 14px;
+  max-width: 445px;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 16px;
+  background: #b8dc9b;
+  color: #102014;
+  text-decoration: none;
+  font-size: 11px;
+  font-weight: bold;
+  border: 1px solid #b8dc9b;
+}
+
+.button:hover {
+  background: #d2efb8;
+  color: #102014;
+}
+
+.button.outline {
+  background: #101d14;
+  color: #e8ecdf;
+  border-color: #73866a;
+}
+
+.hero-caption {
+  position: absolute;
+  bottom: 26px;
+  left: 10.5%;
+  margin-left: -540px;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* ---------- La historia ---------- */
+.story {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 50px;
+  padding: 76px 30px 70px;
+  border-bottom: 1px solid #2a392c;
+}
+
+.story p:not(.eyebrow) {
+  color: #a4afa4;
+}
+
+.stats {
+  display: flex;
+  gap: 30px;
+  border-top: 1px solid #2a392c;
+  padding-top: 16px;
+  margin: 0;
+}
+
+.stats dt {
+  color: #b8dc9b;
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.stats dd {
+  margin: 4px 0 0;
+  color: #a4afa4;
+  font-size: 10px;
+}
+
+/* ---------- Reparto ---------- */
+.cast {
+  padding: 62px 0;
+}
+
+.section-heading {
+  display: grid;
+  grid-template-columns: 380px 1fr;
+  gap: 20px;
+  align-items: start;
+  margin-bottom: 62px;
+}
+
+.section-heading>p {
+  color: #a4afa4;
+  margin: 0;
+  max-width: 410px;
+}
+
+.cast .section-heading {
+  grid-template-columns: 220px 1fr;
+}
+
+.cast-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  width: 100%;
+  max-width: 950px;
+  margin: auto;
+  align-items: start;
+}
+
+.cast-card,.episode-card {
+  border: 1px solid #2a392c;
+  background: #101d14;
+}
+
+.cast-card img {
+  height: 170px;
+}
+
+.card-body {
+  padding: 16px 14px;
+}
+
+.card-body h3 {
+  margin-bottom: 20px;
+}
+
+.card-body p {
+  color: #a4afa4;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+.card-body .actor {
+  color: #b8dc9b;
+  font-size: 11px;
+  margin-bottom: 14px;
+}
+
+/* ---------- Episodios ---------- */
+.season {
+  padding: 64px 0;
+  background: #0d1912;
+  border-top: 1px solid #2a392c;
+  border-bottom: 1px solid #2a392c;
+}
+
+.episode-note {
+  padding-bottom: 16px;
+  border-bottom: 1px solid #2a392c;
+  margin-bottom: 28px;
+}
+
+.episodes {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 22px;
+  width: 100%;
+  max-width: 990px;
+  margin: auto;
+  align-items: start;
+}
+
+.episode-card img {
+  height: 130px;
+}
+
+.episode-body {
+  padding: 10px 11px 16px;
+}
+
+.episode-number {
+  color: #b8dc9b;
+  font-size: 9px;
+  margin-bottom: 18px;
+}
+
+.episode-card h3 {
+  font-size: 16px;
+  line-height: 1.25;
+  min-height: 20px;
+  margin-bottom: 16px;
+}
+
+.episode-meta {
+  font-size: 10px;
+  color: #a4afa4;
+  margin-bottom: 12px;
+}
+
+.episode-card details {
+  border-top: 1px solid #2a392c;
+  padding-top: 12px;
+  margin-bottom: 13px;
+  font-size: 11px;
+  color: #b8dc9b;
+}
+
+summary {
+  cursor: pointer;
+  font-weight: bold;
+}
+
+details p {
+  color: #a4afa4;
+  margin: 12px 0 0;
+  font-size: 12px;
+}
+
+.episode-card a {
+  font-size: 10px;
+  text-underline-offset: 3px;
+  text-decoration: none;
+}
+
+
+/* ---------- Tráiler ---------- */
+.trailer {
+  padding: 62px 0 90px;
+}
+
+.trailer .section-heading {
+  margin-bottom: 50px;
+  grid-template-columns: 340px 1fr;
+}
+
+.text-link {
+  font-size: 10px;
+}
+
+.video-frame {
+    max-width: 850px;
+    margin: 0 auto;
+    background: #101d14;
+    border: 1px solid #2a392c;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.video-frame iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+    display: block;
+}
+
+
+/* ---------- Cierre y créditos ---------- */
+.closing {
+  width: 100%;
+  max-width: 840px;
+  margin: 0 auto;
+  padding: 36px 0 70px;
+}
+
+.closing h2 {
+  margin-bottom: 26px;
+}
+
+.closing>p:not(.eyebrow) {
+  color: #a4afa4;
+}
+
+.muted {
+  color: #a4afa4;
+}
+
+.credits {
+  border-top: 1px solid #2a392c;
+  margin-top: 30px;
+  padding-top: 28px;
+}
+
+.credits .eyebrow {
+  letter-spacing: 0;
+  font-size: 11px;
+  margin-bottom: 12px;
+}
+
+.credits p:last-child {
+  color: #a4afa4;
+  margin: 0;
+}
+
+/* ---------- Pie de página ---------- */
+footer {
+  border-top: 1px solid #2a392c;
+  padding: 42px 60px 28px;
+}
+
+.footer-top {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  margin-bottom: 28px;
+}
+
+.footer-top p {
+  color: #a4afa4;
+  text-align: center;
+  margin: 0;
+  font-size: 12px;
+}
+
+.footer-top strong {
+  color: #e8ecdf;
+}
+
+.footer-top>a:last-child {
+  font-size: 12px;
+  text-decoration: none;
+}
+
+.legal {
+  border-top: 1px solid #2a392c;
+  padding-top: 20px;
+  text-align: center;
+  font-size: 9px;
+  color: #7c887d;
+}
+
+.legal p {
+  margin-bottom: 10px;
+}
+
+.legal a {
+  margin: 0 8px;
+}
+
+/* ---------- Pantallas medianas: el panel de la portada deja de calcularse desde el centro ---------- */
+@media (max-width: 1120px) {
+    .hero-panel {
+        left: 20px;
+        margin-left: 0;
+    }
+
+    .hero-caption {
+        left: 20px;
+        margin-left: 0;
+    }
+
+    .container,
+    .cast-grid,
+    .episodes,
+    .closing {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+}
+
+/* ---------- Tableta ---------- */
+@media (max-width: 900px) {
+    nav {
+        height: auto;
+        flex-direction: column;
+        gap: 12px;
+        padding: 14px 10px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        white-space: normal;
+        gap: 10px 20px;
+    }
+
+    .hero {
+        height: auto;
+        padding: 20px;
+    }
+
+    .hero-panel {
+        position: static;
+        width: auto;
+        max-width: 505px;
+    }
+
+    .hero-caption {
+        position: static;
+        margin-top: 16px;
+    }
+
+    .hero h1 {
+        font-size: 64px;
+    }
+
+    .story {
+        grid-template-columns: 1fr;
+        gap: 30px;
+        padding-top: 50px;
+        padding-bottom: 50px;
+    }
+
+    .section-heading,
+    .cast .section-heading,
+    .trailer .section-heading {
+        grid-template-columns: 1fr;
+        margin-bottom: 36px;
+    }
+
+    .cast-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .episodes {
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .footer-top {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    footer {
+        padding: 30px 20px;
+    }
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width: 560px) {
+    .hero h1 {
+        font-size: 48px;
+    }
+
+    .hero .lead {
+        font-size: 22px;
+    }
+
+    .actions {
+        flex-wrap: wrap;
+    }
+
+    .stats {
+        flex-wrap: wrap;
+    }
+
+    .cast-grid,
+    .episodes {
+        grid-template-columns: 1fr;
+    }
+}

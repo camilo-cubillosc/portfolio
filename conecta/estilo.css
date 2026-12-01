@@ -1,0 +1,811 @@
+/* ---------- Base y tipografía ---------- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    color: #292235;
+    background-image: url("imagenes/conecta_BG.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+}
+
+h1 {
+    color: #292235;
+    font-size: 44px;
+    line-height: 1.08;
+    font-weight: 800;
+    letter-spacing: -1.8px;
+    margin-bottom: 20px;
+}
+
+h2 {
+    font-size: 16px;
+    line-height: 1.5;
+    font-weight: 700;
+    margin-bottom: 17px;
+}
+
+.cabeza {
+    color: #F65DFC;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.subtitulo {
+    color: #85818c;
+    font-size: 11px;
+    line-height: 1.6;
+}
+
+.mensaje {
+    color: #F65DFC;
+}
+
+/* ---------- Botones ---------- */
+.btn {
+    display: inline-block;
+    background-color: #292235;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 700;
+    padding: 13px 16px;
+    margin-top: 10px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn:hover {
+    background-color: #F65DFC;
+    transform: translateY(-2px);
+}
+
+.btn-secundario {
+    padding: 9px 14px;
+    font-size: 12px;
+    font-weight: 700;
+    color: #292235;
+    background: #f1ecee;
+    border: 1px solid #e2dade;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn-secundario:hover {
+    background: #e7dfe3;
+}
+
+/* ---------- Cabecera y menú ---------- */
+.navbarra {
+    box-sizing: border-box;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    height: 85px;
+    width: 100%;
+    padding: 0 3%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #ffffff;
+    border-bottom: 1px solid #eee9eb;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    margin-bottom: 14px;
+    color: #292235;
+    text-decoration: none;
+    font-size: 26px;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 27px;
+    margin-right: 22%;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #292235;
+    font-size: 11px;
+    font-weight: 700;
+    transition: color 0.2s ease;
+}
+
+.nav-links a:hover {
+    color: #F65DFC;
+}
+
+
+/* ---------- Portada ---------- */
+.portada {
+    min-height: 427px;
+    margin: 20px 3% 0;
+    padding: 62px 21px 0;
+    display: flex;
+    align-items: flex-start;
+    background-color: rgba(255, 255, 255, 0.897);
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.pie {
+    margin-top: 18px;
+    color: #766d79;
+    font-size: 9px;
+    line-height: 1.5;
+}
+
+/* ---------- Tarjetas de perfiles ---------- */
+.perfil-seccion {
+    box-sizing: border-box;
+    min-height: 100vh;
+    margin: 20px 3% 0;
+    padding: 16px 32px 0;
+    background-color: rgba(255, 255, 255, 0.897);
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.seccion-header {
+    padding-bottom: 9px;
+    border-bottom: 1px solid #eee9e8;
+    margin-bottom: 15px;
+}
+
+.seccion-header h1 {
+    color: #292235;
+    font-size: 20px;
+    line-height: 1.25;
+    font-weight: 800;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+}
+
+.seccion-header p {
+    font-size: 12px;
+}
+
+/* ---------- Filtros ---------- */
+.filtros {
+    background-color: rgba(255, 255, 255, 0.897);
+    padding: 18px 20px;
+    margin-bottom: 18px;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.filtros-campos {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    gap: 12px;
+    margin: 12px 0;
+}
+
+.filtros label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.filtros select {
+    min-width: 180px;
+    padding: 8px;
+    font-size: 12px;
+    border: 1px solid #ccc5ca;
+    border-radius: 5px;
+    background: #ffffff;
+}
+
+.filtros-contador {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.perfil-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px 7px;
+    align-items: stretch;
+}
+
+.perfil-carta {
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    background: #ffffff;
+    border: 1px solid #ece8e6;
+    border-radius: 15px;
+    transition: transform 0.2s ease, box-shadow 0.4s ease;
+}
+
+.perfil-carta:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px #29223514;
+}
+
+.perfil-carta[hidden] {
+    display: none;
+}
+
+.perfil-imagen {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 15px;
+}
+
+.perfil-contenido {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    padding: 13px 25px 13px 13px;
+    font-size: 20px;
+}
+
+.ciudad {
+    color: #77717c;
+    font-size: 12px;
+    margin-bottom: 6px;
+}
+
+.perfil-contenido h2 {
+    color: #292235;
+    font-size: 20px;
+    line-height: 1.2;
+    font-weight: 700;
+    margin-bottom: 9px;
+}
+
+.perfil-contenido h2 span {
+    color: #6f6875;
+    font-size: 10px;
+    font-weight: 400;
+    white-space: nowrap;
+}
+
+.descripcion {
+    max-width: 780px;
+    color: #443d49;
+    font-size: 12px;
+    line-height: 1.65;
+    margin-bottom: 11px;
+}
+
+.gustos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px;
+    margin-bottom: 13px;
+}
+
+.gustos span {
+    margin-top: 15px;
+    padding: 4px 6px;
+    background: #f5f1f2;
+    color: #453b4b;
+    font-size: 12px;
+    line-height: 1.2;
+    border-radius: 5px;
+}
+
+.perfil-boton {
+    display: block;
+    width: 100%;
+    margin-top: 15px;
+    padding: 10px 5px;
+    background: #29283b;
+    color: #F65DFC;
+    font-size: 10px;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none;
+    border: 1px solid #29283b;
+    border-radius: 5px;
+    transition: background 0.2s ease;
+}
+
+.perfil-boton:hover {
+    background: transparent;
+    color: F65DFC;
+}
+
+/* ---------- Botón «Me gusta» ---------- */
+.me-gusta {
+    margin-top: 12px;
+    padding: 10px;
+    background: #f7f3f5af;
+    border-radius: 5px;
+}
+
+.me-gusta-boton {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 12px;
+    background: #29283b;
+    color: white;
+    font-size: 13px;
+    font-weight: 700;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.me-gusta-boton:hover,
+.me-gusta-boton:has(input:checked) {
+    background: #F65DFC;
+    color: white;
+}
+
+.me-gusta-boton input[type="checkbox"] {
+    appearance: none;
+    display: grid;
+    place-content: center;
+    width: 1.25em;
+    height: 1.25em;
+    margin: 0;
+    color: #ffffff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.me-gusta-boton input[type="checkbox"]::before {
+    content: "♡";
+    font-size: 20px;
+    line-height: 1;
+}
+
+.me-gusta-boton input[type="checkbox"]:checked::before {
+    content: "♥";
+}
+
+.me-gusta-boton input[type="checkbox"]:focus-visible {
+    outline: 2px solid #ffffff;
+    outline-offset: 2px;
+}
+
+.me-gusta p {
+    margin: 8px 0 0;
+    color: #6f6875;
+    font-size: 10px;
+    line-height: 1.5;
+}
+
+.pagina-footer {
+    min-height: 16px;
+    margin: 39px -14px 0;
+    border-top: 1px solid #eee9e8;
+}
+
+/* ---------- Bloques: coincidencias, registro y chat ---------- */
+.bloque {
+    margin: 20px 3%;
+    padding: 45px 32px 20px;
+    background-color: rgba(255, 255, 255, 0.897);
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.bloque h1 {
+    font-size: 27px;
+    letter-spacing: -0.5px;
+    margin: 0 0 10px;
+}
+
+.bloque-intro {
+    color: #443b4c;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 18px;
+}
+
+.bloque-nota {
+    color: #443b4c;
+    font-size: 14px;
+    margin-top: 14px;
+}
+
+.coincidencia {
+    padding: 20px 24px;
+    background-color: rgba(255, 255, 255, 0.897);
+    border: 1px solid #efe5e8;
+    border-radius: 10px;
+}
+
+.coincidencia h2 {
+    font-size: 22px;
+    margin: 0 0 8px;
+}
+
+.coincidencia p {
+    font-size: 15px;
+    margin: 0;
+}
+
+.coincidencia-botones {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 8px;
+}
+
+/* ---------- Formulario de registro ---------- */
+.registro-campos {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px 14px;
+}
+
+.registro label {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.registro input,
+.registro select,
+.registro textarea,
+.chat-borrador textarea {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 9px;
+    font: 13px Arial, Helvetica, sans-serif;
+    background-color: rgba(255, 255, 255, 0.897);
+    border: 1px solid #ccc5ca;
+    border-radius: 5px;
+}
+
+.registro input:focus,
+.registro select:focus,
+.registro textarea:focus,
+.chat-borrador textarea:focus {
+    outline: 2px solid #e94c69;
+    outline-offset: 1px;
+}
+
+.registro-presentacion {
+    grid-column: span 2;
+}
+
+.registro .registro-check {
+    flex-direction: row;
+    align-items: center;
+    font-weight: 400;
+    margin-top: 18px;
+}
+
+.registro .registro-check input {
+    width: auto;
+}
+
+.registro-botones {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 6px;
+}
+
+.registro-botones .btn {
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+.btn-secundario {
+    color: #29283b;
+    background: white;
+}
+
+.btn-secundario:hover {
+    background: #F65DFC;
+    color: white;
+}
+
+.registro-ayuda {
+    color: #766d79;
+    font-size: 10px;
+    margin-top: 12px;
+}
+
+.registro-resultado {
+    margin-top: 10px;
+    padding: 14px 16px;
+    font-size: 13px;
+    background: #ffffff;
+    border: 1px solid #e6e0e3;
+    border-radius: 5px;
+}
+
+.registro-resultado.ok {
+    background: #eef8f0;
+    border-color: #9fd3aa;
+    color: #1f5a2c;
+}
+
+/* ---------- Chat ficticio ---------- */
+.chat {
+    padding: 22px 24px;
+    background-color: rgba(255, 255, 255, 0.897);
+    border: 1px solid #ece8e6;
+    border-radius: 10px;
+    font-size: 13px;
+}
+
+.msg {
+    max-width: 80%;
+    padding: 12px 14px;
+    margin: 0 0 10px;
+    border-radius: 8px;
+}
+
+.msg-ella {
+    background: #f0eaf5;
+}
+
+.msg-tu {
+    margin-left: auto;
+    background: #fbe3e7;
+}
+
+.chat-botones {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 12px;
+}
+
+.chat-respuesta {
+    display: none;
+    margin-top: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #ece8e6;
+}
+
+.chat-respuesta.visible {
+    display: block;
+}
+
+.chat-respuesta h2 {
+    font-size: 18px;
+    margin: 0 0 10px;
+}
+
+.chat-borrador {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-top: 14px;
+}
+
+/* ---------- Fichas completas de cada perfil ---------- */
+.perfil-seccion2 {
+    margin: 0 3%;
+    padding: 35px 24px 20px;
+    background-color: rgba(255, 255, 255, 0.897);
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+.seccion-header2 {
+    margin-bottom: 22px;
+}
+
+.seccion-header2 h1 {
+    color: #29283b;
+    font-size: 27px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 7px;
+}
+
+.perfil-grid2 {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.perfil-carta2 {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 155px;
+    padding: 14px 16px;
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    background-color: #ffffff;
+    border: 1px solid #eeebeb;
+    border-radius: 15px;
+    transition: transform 0.2s ease, box-shadow 0.4s ease;
+}
+
+.perfil-carta2:hover {
+    border-color: #ddd5d9;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 18px #29223514;
+}
+
+.perfil-imagen2 {
+    display: block;
+    width: 230px;
+    height: 200px;
+    object-fit: cover;
+    object-position: center;
+    border-radius: 5px;
+}
+
+.perfil-contenido2 {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.perfil-contenido2 h2 {
+    color: #29283b;
+    font-size: 17px;
+    font-weight: 700;
+    line-height: 1.4;
+    margin-bottom: 7px;
+}
+
+.descripcion2 {
+    max-width: 570px;
+    color: #555360;
+    font-size: 11px;
+    line-height: 1.65;
+    margin-bottom: 8px;
+}
+
+.perfil-boton2 {
+    display: inline-block;
+    padding: 10px;
+    margin-top: 5px;
+    background: transparent;
+    border: 1px solid #29283b;
+    border-radius: 5px;
+    color: #29283b;
+    font-size: 12px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.perfil-boton2:hover {
+    background: #29283b;
+    color: #F65DFC;
+}
+
+/* ---------- Sobre nosotros ---------- */
+.portada2 {
+    box-sizing: border-box;
+    min-height: 427px;
+    margin: 20px 3%;
+    padding: 62px 21px 20px;
+    display: flex;
+    align-items: flex-start;
+    background-color: rgba(255, 255, 255, 0.897);
+    border: 1px solid white;
+    border-radius: 5px;
+}
+
+/* ---------- Pie de página ---------- */
+.conecta-footer {
+    box-sizing: border-box;
+    width: 100%;
+    min-height: 182px;
+    padding: 40px 25px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: white;
+    background-image: url("imagenes/conecta_BG.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.logo h1 {
+    font-size: 29px;
+    font-weight: 700;
+    letter-spacing: -0.8px;
+    color: white;
+}
+
+.conecta-footer p {
+    font-size: 12px;
+    line-height: 1.6;
+    font-weight: 400;
+    margin-top: 6px;
+}
+
+
+/* ---------- Tableta ---------- */
+@media (max-width: 900px) {
+    .perfil-seccion,
+    .perfil-seccion2,
+    .bloque {
+        box-sizing: border-box;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .portada,
+    .perfil-seccion,
+    .bloque,
+    .perfil-seccion2,
+    .portada2 {
+        margin-left: 16px;
+        margin-right: 16px;
+    }
+
+    .perfil-grid,
+    .registro-campos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .nav-links {
+        margin-right: 0;
+        gap: 14px;
+        flex-wrap: wrap;
+    }
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width: 560px) {
+    .navbarra {
+        position: static; /* en móvil el menú no se queda fijo */
+        height: auto;
+        flex-direction: column;
+        gap: 8px;
+        padding: 10px 3%;
+    }
+
+    .perfil-grid,
+    .registro-campos {
+        grid-template-columns: 1fr;
+    }
+
+    .registro-presentacion {
+        grid-column: auto;
+    }
+
+    .perfil-carta2 {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .perfil-imagen2 {
+        width: 100%;
+        height: 260px;
+    }
+
+    .msg {
+        max-width: 100%;
+    }
+}

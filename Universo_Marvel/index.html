@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+    <html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Universo Marvel | Proyecto de fans</title>
+    <meta name="description" content="Universo Marvel: página de fans con personajes, valores y lecturas recomendadas, maquetada con HTML y CSS.">
+
+        <link rel="stylesheet" href="Marvel.css">   
+    </head>
+
+    <body>
+
+        <div class="cabecera">
+                <p>Un universo. Infinitas historias./proyecto independiente de fans</p>
+        </div>
+
+        <!-- ===== Cabecera y menú ===== -->
+        <header>
+            <div class="logo">
+                <p class="logo-nombre">MARVEL</p>
+                <p>UNIVERSO DE HÉROES</p>
+            </div>
+            
+            <nav>
+                <a href="#universo">Universo</a>
+                <a href="#personajes">Personajes</a>
+                <a href="#lecturas">Lecturas</a>
+            </nav>
+
+            <a href="#personajes" id="explore" class="boton">EXPLORAR ⬈</a>
+        </header>
+
+            <main>
+            <!-- ===== Portada ===== -->
+            <section class="hero">
+                    <div class="hero-content">
+                        <p>Entra en el universo de Marvel</p>
+
+                        <h1>Lo extraordinario<br>empieza aquí</h1>
+
+                        <p>De las calles de Nueva York a los límites de la realidad. Descubre a los héroes y las historias que conectan este universo.</p>
+
+                        <a href="#personajes" id="find-hero-btn" class="boton">Encuentra a tu héroe ⬈</a>
+                    </div>
+            
+            </section>
+        
+            <!-- ===== Franja de palabras ===== -->
+            <section class="franja" id="universo">
+                <p class="franja-texto">héroes · historias · multiverso · marvel · héroes · historias · multiverso</p>
+            </section>
+
+            <!-- ===== Presentación ===== -->
+            <section class="presentacion">
+
+                <div class="numero">02 / SIN LÍMITES</div>
+
+                <h2>Mucho más<br>que superhéroes.</h2>
+
+                <h3>Una máscara. Una decisión.<br>
+                Una historia que lo cambia todo.</h3>
+
+                <p>
+                    Marvel reúne mundos muy diferentes: héroes urbanos,
+                    reinos extraordinarios y aventuras donde la magia
+                    desafía lo posible. Aquí tienes tres puertas de entrada
+                    para comenzar tu recorrido.
+                </p>
+
+                <a href="#personajes" class="enlace">
+                    DESCUBRE LOS PERSONAJES ↓
+                </a>
+
+            </section>
+
+            <!-- ===== Tarjetas de personajes ===== -->
+            <section class="personajes" id="personajes">
+
+                <div class="numero">03 / LOS PROTAGONISTAS</div>
+
+                <h2>Elige tu universo.</h2>
+
+                <p>Cada héroe abre una nueva historia.</p>
+
+                <div class="contenedor-tarjetas">
+
+                    <article class="tarjeta">
+
+                        <img loading="lazy" src="imagenes/spider.jpg"
+                            alt="Spider-Man">
+
+                        <div class="tarjeta-contenido">
+
+                            <small>01 / NUEVA YORK</small>
+
+                            <h3>SPIDER-MAN</h3>
+
+                            <p>Peter Parker · Héroe urbano</p>
+
+                            <a href="#spiderman" >
+                                DESCUBRIR →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="tarjeta">
+
+                        <img loading="lazy" src="imagenes/strange.jpg"
+                            alt="Doctor Strange">
+
+                        <div class="tarjeta-contenido">
+
+                            <small>02 / ARTES MÍSTICAS</small>
+
+                            <h3>DOCTOR STRANGE</h3>
+
+                            <p>Stephen Strange · Magia</p>
+
+                            <a href="#strange">
+                                DESCUBRIR →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+
+                    <article class="tarjeta">
+
+                        <img loading="lazy" src="imagenes/panther.jpg"
+                            alt="Black Panther">
+
+                        <div class="tarjeta-contenido">
+
+                            <small>03 / WAKANDA</small>
+
+                            <h3>BLACK PANTHER</h3>
+
+                            <p>T'Challa · Liderazgo</p>
+
+                               <a href="#panther" >
+                                DESCUBRIR →
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </section>
+
+            <!-- ===== Fichas de cada personaje ===== -->
+            <section class="detalles">
+
+            <article class="detalle" id="spiderman">
+
+                <small>CONOCE AL PERSONAJE / 01</small>
+
+                <h3>SPIDER-MAN</h3>
+
+                <h4>PETER PARKER / NUEVA YORK</h4>
+
+                <p>
+                    Peter Parker combina su vida cotidiana con la responsabilidad de ser Spider-Man. Su agilidad, su sentido arácnido y sus telarañas hacen de la ciudad el escenario de sus
+                    aventuras. Explora su historia en la ficha oficial de Marvel.
+                </p>
+
+                <a href="https://www.marvel.com/characters/spider-man-peter-parker/in-comics" class="enlace" target="_blank">
+                    FICHA OFICIAL DE SPIDER-MAN ↗
+                </a>
+
+                <a href="#personajes" class="enlace">
+                    VOLVER A LOS PERSONAJES ↑
+                </a>
+
+            </article>
+
+
+            <article class="detalle" id="strange">
+
+                <small>CONOCE AL PERSONAJE / 02</small>
+
+                <h3>DOCTOR STRANGE</h3>
+
+                <h4>STEPHEN STRANGE / ARTES MÍSTICAS</h4>
+
+                <p>
+                    Stephen Strange abre la puerta al lado místico del universo Marvel. Sus aventuras exploran la magia, otras dimensiones y amenazas que desafían la realidad. Descubre
+                    sus poderes y su historia en Marvel.
+                </p>
+
+                <a href="https://www.marvel.com/characters/doctor-strange-stephen-strange/in-comics" class="enlace" target="_blank">
+                    FICHA OFICIAL DE DOCTOR STRANGE ↗
+                </a>
+
+                <a href="#personajes" class="enlace">
+                    VOLVER A LOS PERSONAJES ↑
+                </a>
+
+            </article>
+
+
+            <article class="detalle" id="panther">
+
+                <small>CONOCE AL PERSONAJE / 03</small>
+
+                <h3>BLACK PANTHER</h3>
+
+                <h4>T'CHALLA / WAKANDA</h4>
+
+                <p>
+                   T'Challa es el rey de Wakanda y el guerrero conocido como Black Panther. Su historia conecta liderazgo, tecnología y la protección de su pueblo. Continúa el recorrido en la ficha oficial de Marvel.
+                </p>
+
+                <a href="https://www.marvel.com/characters/black-panther-t-challa/in-comics" class="enlace" target="_blank">
+                    FICHA OFICIAL DE BLACK PANTHER ↗
+                </a>
+
+                <a href="#personajes" class="enlace">
+                    VOLVER A LOS PERSONAJES ↑
+                </a>
+
+            </article>
+
+            </section>
+
+            <!-- ===== Valores ===== -->
+            <section class="historias" id="historias">
+
+                <div class="numero">04 / LAS HISTORIAS NOS CONECTAN</div>
+
+                <h2>
+                    No todos los héroes<br>
+                    eligen serlo.<br>
+                    <span class="rojo">Deciden actuar.</span>
+                </h2>
+
+                <div class="valores">
+
+                    <div class="valor">
+
+                        <h4>01 / RESPONSABILIDAD</h4>
+                        <p>
+                            El poder plantea decisiones. Lo que un
+                            héroe hace con él define su historia.
+                        </p>
+                    </div>
+
+                    <div class="valor">
+
+                        <h4>02 / IDENTIDAD</h4>
+                        <p>
+                            Detrás de cada máscara hay una
+                            persona, con dudas, vínculos y algo que
+                            proteger.
+                        </p>
+                    </div>
+
+                    <div class="valor">
+
+                        <h4>03 / LEGADO</h4>
+                        <p>
+                            Una historia puede abrir la puerta a otra.
+                            Siempre queda un universo por explorar.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== Lecturas recomendadas ===== -->
+            <section class="comics" id="lecturas">
+
+                <div class="numero">05 / PASA A LA SIGUIENTE VIÑETA</div>
+
+                <h2>Tu próxima historia.</h2>
+
+                <p>Explora las guías oficiales de Marvel. Los contenidos de destino están en inglés.</p>
+
+                <div class="contenedor-comics" >
+
+                    <article class="comic">
+                        
+                        <a href="https://www.marvel.com/comics/discover/114/civil-war-the-complete-event" target="_blank" class="img"><img loading="lazy" src="imagenes/civil-war.jpg" alt="Civil War"></a>
+                      
+
+                        <small>EVENTO / CÓMICS</small>
+
+                        <h3>Civil War ↗</h3>
+
+                        <p>Consulta la guía de lectura del evento.</p>
+
+                    </article>
+
+                    <article class="comic">
+
+                        <a href="https://www.marvel.com/comics/guides/1556/house-of-x-powers-of-x" target="_blank" class="img"><img loading="lazy" src="imagenes/house-of-x.jpg" alt="House of X"></a>
+
+                        <small>MUTANTES / CÓMICS</small>
+
+                        <h3>House of X ↗</h3>
+
+                        <p>Descubre la guía de estas dos series.</p>
+
+                    </article>
+
+                    <article class="comic">
+
+                        <a href="https://www.marvel.com/comics/discover/460/black-panther" target="_blank" class="img"><img loading="lazy" src="imagenes/black-panther-comic.jpg" alt="Black Panther"></a>
+
+                        <small>PERSONAJE / CÓMICS</small>
+
+                        <h3>Black Panther ↗</h3>
+
+                        <p>Continúa explorando las historias de T'Challa.</p>
+
+                    </article>
+                </div>
+            </section>
+
+            <!-- ===== Cierre ===== -->
+            <section class="final">
+
+                <h2>SIEMPRE HAY UNA HISTORIA MÁS.</h2>
+
+                <a href="#universo">VUELVE AL UNIVERSO ↑</a>
+
+            </section>
+
+            </main>
+
+            <!-- ===== Pie de página ===== -->
+            <footer>
+
+                <div class="logo">MARVEL</div>
+
+                <p>Universo de héroes</p>
+
+                 <nav class="nav">
+                    <a href="#personajes">Personajes</a>
+                    <a href="#lecturas">Lecturas</a>
+                    <a href="https://www.marvel.com/" target="_blank">Marvel Oficial ↗</a>
+                </nav>
+
+                <p>
+                    Diseño y desarrollo por <strong>Camilo Cubillos.</strong>
+                </p>
+
+                <hr class="linea"></hr>
+
+                <div class="footer-legal">
+                    <p>© 2026 - Proyecto independiente de fans. Sin afiliación oficial con Marvel.</p>
+                    <p>Personajes, imágenes y portadas: © sus respectivos titulares. Fondo original.</p>
+                </div>
+            </footer>
+    </body>
+</html>

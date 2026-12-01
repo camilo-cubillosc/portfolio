@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Calculadora con las operaciones básicas, hecha con HTML, CSS y JavaScript.">
+    <title>Calculadora</title>
+    <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+
+    <h1>Calculadora</h1>
+
+    <div class="calculadora">
+
+        <!-- Pantalla: solo se escribe con los botones -->
+        <input type="text" id="pantalla" readonly placeholder="0" aria-label="Pantalla">
+
+        <!-- Teclado: cada botón guarda en data-valor lo que escribe -->
+        <div class="botones">
+            <button type="button" data-valor="7">7</button>
+            <button type="button" data-valor="8">8</button>
+            <button type="button" data-valor="9">9</button>
+            <button type="button" data-valor="/">÷</button>
+
+            <button type="button" data-valor="4">4</button>
+            <button type="button" data-valor="5">5</button>
+            <button type="button" data-valor="6">6</button>
+            <button type="button" data-valor="*">×</button>
+
+            <button type="button" data-valor="1">1</button>
+            <button type="button" data-valor="2">2</button>
+            <button type="button" data-valor="3">3</button>
+            <button type="button" data-valor="-">−</button>
+
+            <button type="button" data-valor="0">0</button>
+            <button type="button" data-valor=".">.</button>
+            <button type="button" id="borrar" class="red">C</button>
+            <button type="button" data-valor="+">+</button>
+
+            <button type="button" id="igual" class="igual">=</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

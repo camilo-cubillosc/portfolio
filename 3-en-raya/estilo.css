@@ -1,0 +1,181 @@
+/* ---------- Página ---------- */
+body {
+    min-height: 100vh;
+    text-align: center;
+    font-family: Georgia, "Times New Roman", serif;
+    background-image: url("3Raya_VS_CPU.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+/* ---------- Título ---------- */
+h1 {
+    font-size: 65px;
+    font-weight: 900;
+    font-style: italic;
+    color: #17243d;
+    margin: 0 0 10px;
+    font-family: "Brush Script MT", "Segoe Script", cursive;
+    text-shadow: 2px 3px 2px #999;
+}
+
+/* Raya roja debajo del título */
+h1::after {
+    content: "";
+    display: block;
+    width: 95%;
+    height: 8px;
+    background: #ed432b;
+    margin: -2px auto 15px;
+    border-radius: 50%;
+    transform: rotate(-2deg);
+}
+
+.size {
+    width: 50%;
+    margin: 0 auto 30px;
+}
+
+/* ---------- Jugadores y marcador ---------- */
+.jugadores {
+    font-size: 25px;
+    font-weight: bold;
+    color: #17243d;
+    margin-bottom: 18px;
+    word-spacing: 3px;
+}
+
+.azul {
+    color: #0864df;
+}
+
+.rojo {
+    color: #e63b25;
+}
+
+.marcador {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background: #ffedcf;
+    border: 2px solid #d9b88c;
+    border-radius: 15px;
+    padding: 14px;
+    box-shadow: 0 5px 8px #0005;
+    margin-bottom: 18px;
+}
+
+.puntos {
+    flex: 1;
+    font-size: 19px;
+    font-weight: bold;
+    color: #17243d;
+}
+
+.numero {
+    display: block;
+    width: 70px;
+    margin: 8px auto 0;
+    padding: 7px;
+    color: white;
+    font-family: monospace;
+    font-size: 25px;
+    border-radius: 10px;
+}
+
+.numero.azul {
+    background: #0864df;
+}
+
+.numero.rojo {
+    background: #e63b25;
+}
+
+/* ---------- Mensaje de turno ---------- */
+.mensaje {
+    background: #c5d1e3;
+    color: #17243d;
+    padding: 20px 10px;
+    border-radius: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 18px;
+}
+
+/* ---------- Tablero ---------- */
+.contenedor {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+    background-color: #a3613b;
+    margin: 0 auto 30px;
+    border-radius: 16px;
+    border: 3px solid #3d1d10;
+    width: 90%;
+    max-width: 400px;
+    aspect-ratio: 1 / 1;
+    padding: 10px;
+}
+
+.casillas {
+    border: 2px solid #a3613b;
+    font-family: inherit;
+    font-size: 55px;
+    background-color: antiquewhite;
+    border-radius: 9px;
+    cursor: pointer;
+    min-height: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Casilla marcada por el usuario */
+.casillas.x {
+    background-color: #ADD8E6;
+    color: #0864df;
+}
+
+/* Casilla marcada por la CPU */
+.casillas.o {
+    background-color: #FFCCCC;
+    color: #e63b25;
+}
+
+/* ---------- Botón Reiniciar ---------- */
+.reiniciar {
+    background: #0864df;
+    color: white;
+    border: 3px solid #0646a5;
+    border-radius: 13px;
+    padding: 17px 30px;
+    font-family: inherit;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 5px 8px #0005;
+}
+
+.reiniciar:hover {
+    background: #034cb5;
+}
+
+/* ---------- Móvil ---------- */
+@media (max-width: 600px) {
+    h1 {
+        font-size: 42px;
+    }
+
+    .size {
+        width: 90%;
+    }
+
+    .jugadores {
+        font-size: 20px;
+    }
+
+    .casillas {
+        font-size: 45px;
+    }
+}
