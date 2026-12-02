@@ -5,6 +5,7 @@
    ========================================================= */
 
 :root, [data-theme="dark"] {
+  color-scheme: dark;
   --bg: #0b0c0e;
   --bg-2: #121417;
   --panel: rgba(255, 255, 255, .045);
@@ -25,6 +26,7 @@
   --term: rgba(16, 18, 21, .82);
 }
 [data-theme="light"] {
+  color-scheme: only light;
   --bg: #f4f5f2;
   --bg-2: #e9ebe6;
   --panel: rgba(255, 255, 255, .7);
