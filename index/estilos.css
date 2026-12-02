@@ -166,7 +166,7 @@ button { font: inherit; color: inherit; cursor: pointer; background: none; borde
 .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: clamp(48px, 7vw, 88px); }
 .stat { padding: 26px; transition: transform .35s var(--ease), border-color .35s; }
 .stat:hover { transform: translateY(-4px); border-color: var(--line-2); }
-.stat strong { display: block; font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: 1; letter-spacing: -.05em; }
+.stat strong { display: block; font-size: clamp(2.4rem, 5vw, 3.6rem); line-height: 1; letter-spacing: -0.01em; /* antes -0.05em */ }
 .stat strong span { background: var(--grad); -webkit-background-clip: text; background-clip: text; color: transparent; }
 .stat sup { font-size: .45em; color: var(--acc-text); vertical-align: top; }
 .stat p { color: var(--text-2); margin-top: 8px; font-size: .95rem; }
@@ -472,8 +472,7 @@ footer a:hover { color: var(--acc-text); }
 /* Con la escena a la vista sobra la tira de miniaturas */
 .escena:not([hidden]) ~ .thumbs { display: none; }
 
-/* Fondo igual que el de la portada: negro, dos luces de color (turquesa y lima)
-   y una rejilla de puntos que se desvanece hacia los bordes.
+/* Fondo igual que el de la portada: negro, y dos luces de color (turquesa y lima).
    container-type permite usar la unidad cqw (1cqw = 1% del ancho de la escena),
    así la perspectiva y las sombras encogen igual que los dispositivos. */
 .escena { position: relative; container-type: inline-size; padding: 6% 9% 10.5% 7%; overflow: hidden;
@@ -481,10 +480,6 @@ footer a:hover { color: var(--acc-text); }
     radial-gradient(ellipse 50% 70% at 8% 30%, rgba(46, 230, 197, .28), rgba(46, 230, 197, 0) 70%),
     radial-gradient(ellipse 45% 65% at 96% 78%, rgba(200, 245, 96, .22), rgba(200, 245, 96, 0) 70%),
     #0b0c0e; }
-.escena::before { content: ""; position: absolute; inset: 0;
-  background-image: radial-gradient(rgba(255, 255, 255, .16) 1.3px, transparent 1.4px); background-size: 26px 26px;
-  mask-image: radial-gradient(ellipse 85% 85% at 50% 40%, #000 35%, transparent 90%);
-  -webkit-mask-image: radial-gradient(ellipse 85% 85% at 50% 40%, #000 35%, transparent 90%); }
 
 /* ---------- Portátil ---------- */
 .dv-portatil { position: relative; width: 66%; margin-left: 6%; }
@@ -536,3 +531,26 @@ footer a:hover { color: var(--acc-text); }
 /* Sombra del móvil sobre la mesa */
 .dv-telefono::after { content: ""; position: absolute; left: -12%; right: -30%; bottom: -3.5%; height: 6%; z-index: -1;
   background: radial-gradient(ellipse at center, rgba(0, 0, 0, .8) 0%, rgba(0, 0, 0, 0) 70%); }
+
+/* La escena llena toda la columna de la ficha y los dispositivos quedan centrados en vertical.
+   El móvil se coloca respecto al centro para que no se separe del portátil. */
+.escena:not([hidden]) { flex: 1 0 auto; display: flex; flex-direction: column; justify-content: center; }
+.dv-telefono { bottom: calc(50% - 27.76cqw); }
+
+/* Barra de navegador dentro de cada pantalla: la captura ocupa el resto */
+.dv-pantalla { display: flex; flex-direction: column; }
+.dv-pantalla img { flex: 1; height: 0; min-height: 0; }
+.dv-nav { flex: none; display: flex; align-items: center; gap: 1.4cqw; height: 3.6cqw; padding: 0 1.4cqw;
+  background: #1d1f24; border-bottom: .12cqw solid #000; }
+/* Hueco a la derecha igual de ancho que los puntos, para que la dirección quede centrada */
+.dv-nav::after { content: ""; flex: none; width: 3.8cqw; }
+.dv-puntos { flex: none; display: flex; gap: .55cqw; width: 3.8cqw; }
+.dv-puntos i { width: .9cqw; height: .9cqw; border-radius: 50%; background: #4d5059; }
+.dv-url { flex: 1; min-width: 0; max-width: 62%; margin: 0 auto; height: 2.2cqw; padding: 0 1cqw; border-radius: 999px;
+  background: #0c0d10; color: #aab0ba; font: 500 1.3cqw/2.2cqw ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+  text-align: center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+/* Móvil: franja oscura detrás de la cámara y barra con la dirección abajo */
+.dv-estado { flex: none; height: 2.3cqw; background: #1d1f24; }
+.dv-nav-movil { height: 3.9cqw; padding: 0 1cqw 1cqw; gap: 0; border-bottom: 0; border-top: .12cqw solid #000; }
+.dv-nav-movil::after { content: none; }
+.dv-nav-movil .dv-url { max-width: none; height: 1.9cqw; padding: 0 .6cqw; font-size: 1cqw; line-height: 1.9cqw; }

@@ -251,6 +251,10 @@ function openModal(i) {
     document.getElementById("mPc").alt = `${p.titulo} en ordenador`;
     document.getElementById("mMovil").src = p.movil;
     document.getElementById("mMovil").alt = `${p.titulo} en móvil`;
+    // Dirección que se muestra en la barra del navegador de cada dispositivo
+    const direccion = new URL(p.enlace, location.href);
+    document.getElementById("mUrlPc").textContent = (direccion.host + direccion.pathname).replace(/\/$/, "");
+    document.getElementById("mUrlMovil").textContent = direccion.host;
   }
   const multi = p.galeria.length > 1;
   document.getElementById("mPrev").hidden = !multi;

@@ -1,95 +1,192 @@
+/* ==========================================================
+   LOTERIA VIRTUAL - hoja de estilos unica
+   Cada pagina lleva una clase en <body>:
+     portada               -> index.html
+     sorteo euromillones   -> Euromillones_Array.html
+     sorteo bonoloto       -> BonoLoto_Array.html
+     sorteo primitiva      -> LaPrimitiva_Array.html
+   ========================================================== */
 
-        body {
-            background-image: url("Euromillones.jpg");
-            background-position: center;
-            background-repeat: no-repeat;
-            background-size: cover;
-            background-attachment: fixed;
-            color: white;
-            text-shadow: 10px gray;
-            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
-            text-align: center;
-            font-size: 25px;
-            color: #122179;
-        }
+/* ---------- Comun a todas las paginas ---------- */
+body {
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+    text-align: center;
+}
 
-        body h2 {
-            font-size: 20px;
-        }
+/* ---------- Portada (index.html) ---------- */
+body.portada {
+    background-image: url("fondo_loteria_virtual.jpg");
+    color: white;
+    text-shadow: 1px 1px 1px gray;
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    margin: auto;
+}
 
+:where(.portada) .header {
+    background-color: #000000d0;
+    width: 100%;
+    padding: 20px;
+}
 
-        button {
-             border-radius: 10px;
-            padding: 10px 30px 10px;
-            background-color: #122179;
-            font-size: 18px;
-            margin-top: 30px;
-            color: aliceblue; 
-            text-decoration: none;
-            
-        }
+:where(.portada) .tarjeta {
+    display: inline-block;
+    margin: 60px 30px 0;
+    padding: 15px;
+    background-color: #fffffff8;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px #00000033;
+    color: blue;
+}
 
-        p {
-            font-weight: bold;
-            font-size: 36px;
-        }
+:where(.portada) .tarjeta img {
+    border-radius: 10px;
+}
 
-        .casilla {
-            border: 2px solid none;
-            border-radius: 10px;
-            margin: 80px auto;
-            padding: 5px;
-            width: 50% ;
-            align-items: center;
-            background-color: rgba(240, 248, 255, 0.61);
-        }
+:where(.portada) .tarjeta img:hover {
+    transform: scale(1.05);
+    transition: transform 0.3s ease;
+}
 
-        
-        .boton {
-            border-radius: 10px;
-            padding: 10px 30px 10px;
-            background-color: #122179;
-            font-size: 18px;
-            margin-top: 30px;
-            color: aliceblue; 
-            text-decoration: none;
-        }
+:where(.portada) footer {
+    background-color: #00000080;
+    width: 100%;
+    padding: 20px;
+    margin-top: 50px;
+}
 
-        /* Resultado pintado como bolas */
-        #resultado {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            align-items: center;
-            gap: 10px;
-            min-height: 60px;
-        }
+/* ---------- Sorteos: reglas comunes ---------- */
+body.sorteo {
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    font-size: 25px;
+}
 
-        .bola {
-            width: 56px;
-            height: 56px;
-            border-radius: 50%;
-            background: radial-gradient(circle at 30% 30%, #ffffff, #d5d5d5);
-            color: #111111;
-            font-size: 22px;
-            text-shadow: none;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            box-shadow: 0 3px 6px #00000055;
-        }
+body:where(.sorteo) h2 {
+    font-size: 20px;
+}
 
-        .bola.extra {
-            background: radial-gradient(circle at 30% 30%, #fff1a8, #f0a500);
-        }
+:where(.sorteo) button {
+    border-radius: 12px;
+    padding: 10px 30px 10px;
+    font-size: 18px;
+    margin-top: 30px;
+}
 
-        .etiqueta {
-            width: 100%;
-            font-size: 16px;
-        }
+:where(.sorteo) p {
+    font-weight: bold;
+    font-size: 36px;
+}
 
-        @media (max-width: 700px) {
-            .casilla {
-                width: 90%;
-            }
-        }
+:where(.sorteo) .casilla {
+    border: 2px solid none;
+    border-radius: 10px;
+    margin: 80px auto;
+    padding: 5px;
+    width: 50%;
+    align-items: center;
+    background-color: rgba(240, 248, 255, 0.61);
+}
+
+:where(.sorteo) .boton {
+    border-radius: 10px;
+    padding: 10px 30px 10px;
+    background-color: #0d3814;
+    font-size: 18px;
+    margin-top: 30px;
+    color: aliceblue;
+    text-decoration: none;
+}
+
+/* Resultado pintado como bolas */
+:where(.sorteo) #resultado {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    min-height: 60px;
+}
+
+:where(.sorteo) .bola {
+    width: 56px;
+    height: 56px;
+    border-radius: 50%;
+    background: radial-gradient(circle at 30% 30%, #ffffff, #d5d5d5);
+    color: #111111;
+    font-size: 22px;
+    text-shadow: none;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 3px 6px #00000055;
+}
+
+:where(.sorteo) .bola.extra {
+    background: radial-gradient(circle at 30% 30%, #fff1a8, #f0a500);
+}
+
+:where(.sorteo) .etiqueta {
+    width: 100%;
+    font-size: 16px;
+}
+
+/* ---------- Euromillones ---------- */
+body.euromillones {
+    background-image: url("Euromillones.jpg");
+    color: #122179;
+}
+
+:where(.euromillones) button {
+    border-radius: 10px;
+    background-color: #122179;
+    color: aliceblue;
+    text-decoration: none;
+}
+
+:where(.euromillones) .boton {
+    background-color: #122179;
+}
+
+/* ---------- Bonoloto ---------- */
+body.bonoloto {
+    background-image: url("Bonoloto.jpg");
+    color: #0d3814;
+    text-shadow: 1px 1px 1px gray;
+    text-transform: uppercase;
+}
+
+body:where(.bonoloto) h2 {
+    color: #0a8d0a;
+}
+
+:where(.bonoloto) button {
+    background-color: #0d3814;
+    color: aliceblue;
+}
+
+:where(.bonoloto) p {
+    font-size: 26px;
+}
+
+/* ---------- La Primitiva ---------- */
+body.primitiva {
+    background-image: url("Loteria_Primitiva.jpg");
+    color: #1c7421;
+    text-shadow: 1px 1px 1px gray;
+}
+
+:where(.primitiva) button {
+    padding: 15px 50px 15px;
+    background-color: #ebeae8e6;
+    font-size: 20px;
+}
+
+/* ---------- Movil ---------- */
+@media (max-width: 700px) {
+    :where(.sorteo) .casilla {
+        width: 90%;
+    }
+}
