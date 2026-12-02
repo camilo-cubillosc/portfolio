@@ -10,13 +10,30 @@ const finePointer = matchMedia("(hover: hover) and (pointer: fine)").matches && 
 (function theme() {
   const btn = document.getElementById("themeBtn");
   const root = document.documentElement;
-  const label = () => btn.setAttribute("aria-label", root.dataset.theme === "dark" ? "Cambiar a tema claro" : "Cambiar a tema oscuro");
-  label();
+  const meta = document.querySelector('meta[name="theme-color"]');
+  const sync = () => {
+    btn.setAttribute("aria-label", root.dataset.theme === "dark" ? "Cambiar a tema claro" : "Cambiar a tema oscuro");
+    if (meta) meta.content = root.dataset.theme === "light" ? "#f4f5f2" : "#0b0c0e";
+  };
+  sync();
   btn.addEventListener("click", () => {
     root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
     try { localStorage.setItem("cc-tema", root.dataset.theme); } catch (e) {}
-    label();
+    sync();
   });
+  // Si el usuario no ha elegido tema, sigue los cambios día/noche del dispositivo
+  if (window.matchMedia) {
+    const mq = matchMedia("(prefers-color-scheme: light)");
+    const follow = (e) => {
+      let saved = null;
+      try { saved = localStorage.getItem("cc-tema"); } catch (err) {}
+      if (saved) return;
+      root.dataset.theme = e.matches ? "light" : "dark";
+      sync();
+    };
+    if (mq.addEventListener) mq.addEventListener("change", follow);
+    else if (mq.addListener) mq.addListener(follow);
+  }
 })();
 
 /* ---------- Reloj de Madrid ---------- */
