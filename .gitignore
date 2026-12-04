@@ -1,0 +1,10 @@
+# Ajustes del editor
+.vscode/
+*.code-workspace
+
+# Archivos del sistema (macOS)
+.DS_Store
+
+# Copias de seguridad y temporales
+*.bak
+*~
